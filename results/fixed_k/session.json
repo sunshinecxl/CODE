@@ -1,0 +1,3720 @@
+{
+  "mode": "session",
+  "params": {
+    "prefill_tokens_per_second": 28209.344889819527,
+    "load_seconds_per_chunk": 0.0023092954765146305,
+    "ttft_intercept_seconds": 0.059804588314595536,
+    "failure_per_hour": 2,
+    "placement": "greedy",
+    "repair_on_miss": true,
+    "quantiles": [
+      50,
+      80,
+      90,
+      95,
+      99
+    ]
+  },
+  "outcomes": {
+    "fixed_1": {
+      "k": 1,
+      "seeds": [
+        42,
+        1042,
+        2042,
+        3042,
+        4042,
+        5042,
+        6042,
+        7042,
+        8042,
+        9042
+      ],
+      "elapsed_seconds": 120.55781817436218,
+      "session": {
+        "length_buckets": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11-20",
+          "21+"
+        ],
+        "turn_buckets": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11-20",
+          "21+"
+        ],
+        "by_length": {
+          "1": {
+            "n_sessions": 1647690,
+            "n_fully_available": 1647690,
+            "availability": 1.0,
+            "seed_availability_min": 1.0,
+            "seed_availability_max": 1.0
+          },
+          "2": {
+            "n_sessions": 315450,
+            "n_fully_available": 313764,
+            "availability": 0.9946552543984784,
+            "seed_availability_min": 0.9941353621810113,
+            "seed_availability_max": 0.9952131875099065
+          },
+          "3": {
+            "n_sessions": 167970,
+            "n_fully_available": 165471,
+            "availability": 0.9851223432755849,
+            "seed_availability_min": 0.9835089599333214,
+            "seed_availability_max": 0.9863666130856701
+          },
+          "4": {
+            "n_sessions": 104190,
+            "n_fully_available": 101621,
+            "availability": 0.9753431231404166,
+            "seed_availability_min": 0.9720702562625971,
+            "seed_availability_max": 0.9786927728188886
+          },
+          "5": {
+            "n_sessions": 67510,
+            "n_fully_available": 64909,
+            "availability": 0.9614723744630426,
+            "seed_availability_min": 0.9580802844023107,
+            "seed_availability_max": 0.9672641090208858
+          },
+          "6": {
+            "n_sessions": 47880,
+            "n_fully_available": 45288,
+            "availability": 0.9458646616541353,
+            "seed_availability_min": 0.9383876357560568,
+            "seed_availability_max": 0.9494569757727652
+          },
+          "7": {
+            "n_sessions": 33320,
+            "n_fully_available": 30950,
+            "availability": 0.9288715486194478,
+            "seed_availability_min": 0.918967587034814,
+            "seed_availability_max": 0.9372749099639855
+          },
+          "8": {
+            "n_sessions": 24040,
+            "n_fully_available": 21996,
+            "availability": 0.9149750415973378,
+            "seed_availability_min": 0.9097337770382695,
+            "seed_availability_max": 0.9217970049916805
+          },
+          "9": {
+            "n_sessions": 18820,
+            "n_fully_available": 17011,
+            "availability": 0.9038788522848034,
+            "seed_availability_min": 0.8916046758767269,
+            "seed_availability_max": 0.9133900106269925
+          },
+          "10": {
+            "n_sessions": 15780,
+            "n_fully_available": 14028,
+            "availability": 0.8889733840304183,
+            "seed_availability_min": 0.8814955640050697,
+            "seed_availability_max": 0.899873257287706
+          },
+          "11-20": {
+            "n_sessions": 54010,
+            "n_fully_available": 44368,
+            "availability": 0.8214775041658952,
+            "seed_availability_min": 0.815774856508054,
+            "seed_availability_max": 0.8263284576930198
+          },
+          "21+": {
+            "n_sessions": 17310,
+            "n_fully_available": 11519,
+            "availability": 0.6654534950895437,
+            "seed_availability_min": 0.6568457538994801,
+            "seed_availability_max": 0.6782206816868862
+          }
+        },
+        "single_turn": {
+          "n_sessions": 1647690,
+          "n_fully_available": 1647690,
+          "availability": 1.0
+        },
+        "multi_turn": {
+          "n_sessions": 866280,
+          "n_fully_available": 830925,
+          "availability": 0.9591875606039618
+        },
+        "request_by_turn": {
+          "1": {
+            "n_requests": 2513970,
+            "deps_total": 0,
+            "deps_ok": 0,
+            "availability": null,
+            "seed_availability_min": null,
+            "seed_availability_max": null
+          },
+          "2": {
+            "n_requests": 866280,
+            "deps_total": 3100870,
+            "deps_ok": 3091994,
+            "availability": 0.9971375775185674,
+            "seed_availability_min": 0.9966041788272324,
+            "seed_availability_max": 0.9977748180349386
+          },
+          "3": {
+            "n_requests": 550830,
+            "deps_total": 3390130,
+            "deps_ok": 3378271,
+            "availability": 0.9965019040567766,
+            "seed_availability_min": 0.9961210927014599,
+            "seed_availability_max": 0.9968998239005584
+          },
+          "4": {
+            "n_requests": 382860,
+            "deps_total": 3290330,
+            "deps_ok": 3277544,
+            "availability": 0.996114067585926,
+            "seed_availability_min": 0.9954472651679315,
+            "seed_availability_max": 0.9968696149018488
+          },
+          "5": {
+            "n_requests": 278670,
+            "deps_total": 3029640,
+            "deps_ok": 3018258,
+            "availability": 0.9962431179942172,
+            "seed_availability_min": 0.9952139528128755,
+            "seed_availability_max": 0.9968412088564979
+          },
+          "6": {
+            "n_requests": 211160,
+            "deps_total": 2787460,
+            "deps_ok": 2776722,
+            "availability": 0.996147747411622,
+            "seed_availability_min": 0.9957093554705718,
+            "seed_availability_max": 0.9966672167492986
+          },
+          "7": {
+            "n_requests": 163280,
+            "deps_total": 2532070,
+            "deps_ok": 2522356,
+            "availability": 0.996163613170252,
+            "seed_availability_min": 0.9959203339560123,
+            "seed_availability_max": 0.9965403800052921
+          },
+          "8": {
+            "n_requests": 129960,
+            "deps_total": 2280270,
+            "deps_ok": 2271974,
+            "availability": 0.9963618343441786,
+            "seed_availability_min": 0.9956934924372991,
+            "seed_availability_max": 0.9969082608638451
+          },
+          "9": {
+            "n_requests": 105920,
+            "deps_total": 2087860,
+            "deps_ok": 2078961,
+            "availability": 0.9957377410362763,
+            "seed_availability_min": 0.9950331918806816,
+            "seed_availability_max": 0.9962305901736707
+          },
+          "10": {
+            "n_requests": 87100,
+            "deps_total": 1888090,
+            "deps_ok": 1879336,
+            "availability": 0.9953635684739605,
+            "seed_availability_min": 0.9944653062089202,
+            "seed_availability_max": 0.9957788029172339
+          },
+          "11-20": {
+            "n_requests": 392080,
+            "deps_total": 11768590,
+            "deps_ok": 11711883,
+            "availability": 0.995181495829152,
+            "seed_availability_min": 0.9947189935242879,
+            "seed_availability_max": 0.9953860233044061
+          },
+          "21+": {
+            "n_requests": 202910,
+            "deps_total": 12164070,
+            "deps_ok": 12115085,
+            "availability": 0.9959729761502524,
+            "seed_availability_min": 0.9956716789692923,
+            "seed_availability_max": 0.9962882489166865
+          }
+        },
+        "ttft_by_turn": {
+          "1": {
+            "n": 2513970,
+            "mean_seconds": 0.08351232437268753,
+            "p50_seconds": 0.06320771590848183,
+            "p80_seconds": 0.08603703018413568,
+            "p90_seconds": 0.09007824420187564,
+            "p95_seconds": 0.13013589192157882,
+            "p99_seconds": 0.42144184149596653
+          },
+          "2": {
+            "n": 866280,
+            "mean_seconds": 0.08177143702849585,
+            "p50_seconds": 0.06931008068234888,
+            "p80_seconds": 0.07819277013071091,
+            "p90_seconds": 0.09805984353081917,
+            "p95_seconds": 0.13384341601685723,
+            "p99_seconds": 0.29190608387294886
+          },
+          "3": {
+            "n": 550830,
+            "mean_seconds": 0.08737773215799184,
+            "p50_seconds": 0.07386796214681376,
+            "p80_seconds": 0.08594108371444419,
+            "p90_seconds": 0.1085980339980947,
+            "p95_seconds": 0.14743554838645256,
+            "p99_seconds": 0.3169746441921482
+          },
+          "4": {
+            "n": 382860,
+            "mean_seconds": 0.09330323343544772,
+            "p50_seconds": 0.07859290083715197,
+            "p80_seconds": 0.09390718727428281,
+            "p90_seconds": 0.12056502009305872,
+            "p95_seconds": 0.16108340188294934,
+            "p99_seconds": 0.3464711761128491
+          },
+          "5": {
+            "n": 278670,
+            "mean_seconds": 0.09822928053941458,
+            "p50_seconds": 0.08323675203297595,
+            "p80_seconds": 0.10158439010183423,
+            "p90_seconds": 0.1328056234158476,
+            "p95_seconds": 0.17475184563503196,
+            "p99_seconds": 0.3455730578484926
+          },
+          "6": {
+            "n": 211160,
+            "mean_seconds": 0.10473640377219744,
+            "p50_seconds": 0.08816929169644461,
+            "p80_seconds": 0.11041655906460679,
+            "p90_seconds": 0.14439752678252277,
+            "p95_seconds": 0.1899858936362188,
+            "p99_seconds": 0.3749169669892124
+          },
+          "7": {
+            "n": 163280,
+            "mean_seconds": 0.11122039749559495,
+            "p50_seconds": 0.09269681841662729,
+            "p80_seconds": 0.11884350281945084,
+            "p90_seconds": 0.15536641496516407,
+            "p95_seconds": 0.20345130026255537,
+            "p99_seconds": 0.3937719327104573
+          },
+          "8": {
+            "n": 129960,
+            "mean_seconds": 0.11545288853637359,
+            "p50_seconds": 0.0971988726293727,
+            "p80_seconds": 0.12661707664597885,
+            "p90_seconds": 0.16513066558556494,
+            "p95_seconds": 0.21875900634570095,
+            "p99_seconds": 0.4170975364268862
+          },
+          "9": {
+            "n": 105920,
+            "mean_seconds": 0.1216636337119932,
+            "p50_seconds": 0.10175675409383757,
+            "p80_seconds": 0.13549467159285344,
+            "p90_seconds": 0.17593270880697548,
+            "p95_seconds": 0.2319480361537932,
+            "p99_seconds": 0.4390860453923344
+          },
+          "10": {
+            "n": 87100,
+            "mean_seconds": 0.12668449660641629,
+            "p50_seconds": 0.10637025054537938,
+            "p80_seconds": 0.14360724210797302,
+            "p90_seconds": 0.18395442735389103,
+            "p95_seconds": 0.2409778293513638,
+            "p99_seconds": 0.4528995763870247
+          },
+          "11-20": {
+            "n": 392080,
+            "mean_seconds": 0.14938871483913674,
+            "p50_seconds": 0.1229048825784981,
+            "p80_seconds": 0.17774062034122756,
+            "p90_seconds": 0.22837347854733758,
+            "p95_seconds": 0.3062254563673952,
+            "p99_seconds": 0.575307520296829
+          },
+          "21+": {
+            "n": 202910,
+            "mean_seconds": 0.22801548714064376,
+            "p50_seconds": 0.17774062034122756,
+            "p80_seconds": 0.2906475294407719,
+            "p90_seconds": 0.3928695688531171,
+            "p95_seconds": 0.5287433437684765,
+            "p99_seconds": 1.0401534800742342
+          }
+        },
+        "ttft_by_session_type": {
+          "single": {
+            "n": 1647690,
+            "mean_seconds": 0.08411675158249349,
+            "p50_seconds": 0.06597275707851444,
+            "p80_seconds": 0.08621427641298392,
+            "p90_seconds": 0.0886602743710897,
+            "p95_seconds": 0.11925297347029665,
+            "p99_seconds": 0.3831371589795626
+          },
+          "multi": {
+            "n": 4237330,
+            "mean_seconds": 0.10323771299089941,
+            "p50_seconds": 0.07620761236761057,
+            "p80_seconds": 0.11282710777694291,
+            "p90_seconds": 0.15977146138500525,
+            "p95_seconds": 0.22281741424968615,
+            "p99_seconds": 0.47272780415701626
+          }
+        }
+      }
+    },
+    "fixed_2": {
+      "k": 2,
+      "seeds": [
+        42,
+        1042,
+        2042,
+        3042,
+        4042,
+        5042,
+        6042,
+        7042,
+        8042,
+        9042
+      ],
+      "elapsed_seconds": 148.0402991771698,
+      "session": {
+        "length_buckets": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11-20",
+          "21+"
+        ],
+        "turn_buckets": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11-20",
+          "21+"
+        ],
+        "by_length": {
+          "1": {
+            "n_sessions": 1647690,
+            "n_fully_available": 1647690,
+            "availability": 1.0,
+            "seed_availability_min": 1.0,
+            "seed_availability_max": 1.0
+          },
+          "2": {
+            "n_sessions": 315450,
+            "n_fully_available": 315285,
+            "availability": 0.9994769377080361,
+            "seed_availability_min": 0.9993025836107149,
+            "seed_availability_max": 0.9995878903154224
+          },
+          "3": {
+            "n_sessions": 167970,
+            "n_fully_available": 167675,
+            "availability": 0.9982437340001191,
+            "seed_availability_min": 0.9978567601357385,
+            "seed_availability_max": 0.9986307078644996
+          },
+          "4": {
+            "n_sessions": 104190,
+            "n_fully_available": 103911,
+            "availability": 0.9973221998272387,
+            "seed_availability_min": 0.9967367309722622,
+            "seed_availability_max": 0.9976965159804204
+          },
+          "5": {
+            "n_sessions": 67510,
+            "n_fully_available": 67140,
+            "availability": 0.9945193304695601,
+            "seed_availability_min": 0.9934824470448822,
+            "seed_availability_max": 0.9954080876907125
+          },
+          "6": {
+            "n_sessions": 47880,
+            "n_fully_available": 47501,
+            "availability": 0.9920843776106933,
+            "seed_availability_min": 0.9910192147034252,
+            "seed_availability_max": 0.9933166248955723
+          },
+          "7": {
+            "n_sessions": 33320,
+            "n_fully_available": 33014,
+            "availability": 0.9908163265306122,
+            "seed_availability_min": 0.9882953181272509,
+            "seed_availability_max": 0.9930972388955582
+          },
+          "8": {
+            "n_sessions": 24040,
+            "n_fully_available": 23718,
+            "availability": 0.9866056572379368,
+            "seed_availability_min": 0.9846089850249584,
+            "seed_availability_max": 0.9887687188019967
+          },
+          "9": {
+            "n_sessions": 18820,
+            "n_fully_available": 18536,
+            "availability": 0.9849096705632306,
+            "seed_availability_min": 0.9829968119022316,
+            "seed_availability_max": 0.987778958554729
+          },
+          "10": {
+            "n_sessions": 15780,
+            "n_fully_available": 15486,
+            "availability": 0.9813688212927757,
+            "seed_availability_min": 0.9784537389100126,
+            "seed_availability_max": 0.9847908745247148
+          },
+          "11-20": {
+            "n_sessions": 54010,
+            "n_fully_available": 51999,
+            "availability": 0.9627661544158489,
+            "seed_availability_min": 0.9611183114238104,
+            "seed_availability_max": 0.9661173856693205
+          },
+          "21+": {
+            "n_sessions": 17310,
+            "n_fully_available": 15641,
+            "availability": 0.9035817446562681,
+            "seed_availability_min": 0.8983246678220682,
+            "seed_availability_max": 0.9081455805892548
+          }
+        },
+        "single_turn": {
+          "n_sessions": 1647690,
+          "n_fully_available": 1647690,
+          "availability": 1.0
+        },
+        "multi_turn": {
+          "n_sessions": 866280,
+          "n_fully_available": 859906,
+          "availability": 0.9926421018608302
+        },
+        "request_by_turn": {
+          "1": {
+            "n_requests": 2513970,
+            "deps_total": 0,
+            "deps_ok": 0,
+            "availability": null,
+            "seed_availability_min": null,
+            "seed_availability_max": null
+          },
+          "2": {
+            "n_requests": 866280,
+            "deps_total": 3100870,
+            "deps_ok": 3100033,
+            "availability": 0.9997300757529338,
+            "seed_availability_min": 0.9996581604517442,
+            "seed_availability_max": 0.9998065059160817
+          },
+          "3": {
+            "n_requests": 550830,
+            "deps_total": 3390130,
+            "deps_ok": 3387844,
+            "availability": 0.999325689575326,
+            "seed_availability_min": 0.9991209776616236,
+            "seed_availability_max": 0.9994749463884866
+          },
+          "4": {
+            "n_requests": 382860,
+            "deps_total": 3290330,
+            "deps_ok": 3287870,
+            "availability": 0.9992523546270435,
+            "seed_availability_min": 0.9988481398522336,
+            "seed_availability_max": 0.9995623539280255
+          },
+          "5": {
+            "n_requests": 278670,
+            "deps_total": 3029640,
+            "deps_ok": 3027455,
+            "availability": 0.9992787921997333,
+            "seed_availability_min": 0.9989767761186148,
+            "seed_availability_max": 0.9995378988922776
+          },
+          "6": {
+            "n_requests": 211160,
+            "deps_total": 2787460,
+            "deps_ok": 2784668,
+            "availability": 0.9989983712770766,
+            "seed_availability_min": 0.9985578268387708,
+            "seed_availability_max": 0.9993865382821637
+          },
+          "7": {
+            "n_requests": 163280,
+            "deps_total": 2532070,
+            "deps_ok": 2529855,
+            "availability": 0.9991252216565892,
+            "seed_availability_min": 0.9989020840656064,
+            "seed_availability_max": 0.9993799539507202
+          },
+          "8": {
+            "n_requests": 129960,
+            "deps_total": 2280270,
+            "deps_ok": 2278833,
+            "availability": 0.9993698114696944,
+            "seed_availability_min": 0.9989036386042004,
+            "seed_availability_max": 0.9995833826695961
+          },
+          "9": {
+            "n_requests": 105920,
+            "deps_total": 2087860,
+            "deps_ok": 2085629,
+            "availability": 0.9989314417633366,
+            "seed_availability_min": 0.998476909371318,
+            "seed_availability_max": 0.9992528234651749
+          },
+          "10": {
+            "n_requests": 87100,
+            "deps_total": 1888090,
+            "deps_ok": 1885586,
+            "availability": 0.9986737920332187,
+            "seed_availability_min": 0.998495834414673,
+            "seed_availability_max": 0.998893061241784
+          },
+          "11-20": {
+            "n_requests": 392080,
+            "deps_total": 11768590,
+            "deps_ok": 11751938,
+            "availability": 0.9985850471466845,
+            "seed_availability_min": 0.998359191712856,
+            "seed_availability_max": 0.998767906775578
+          },
+          "21+": {
+            "n_requests": 202910,
+            "deps_total": 12164070,
+            "deps_ok": 12148862,
+            "availability": 0.998749760565337,
+            "seed_availability_min": 0.998666564727102,
+            "seed_availability_max": 0.9989337450376395
+          }
+        },
+        "ttft_by_turn": {
+          "1": {
+            "n": 2513970,
+            "mean_seconds": 0.08351232437268753,
+            "p50_seconds": 0.06320771590848183,
+            "p80_seconds": 0.08603703018413568,
+            "p90_seconds": 0.09007824420187564,
+            "p95_seconds": 0.13013589192157882,
+            "p99_seconds": 0.42144184149596653
+          },
+          "2": {
+            "n": 866280,
+            "mean_seconds": 0.08118999259329764,
+            "p50_seconds": 0.06928482043955414,
+            "p80_seconds": 0.07803568964316995,
+            "p90_seconds": 0.09751260907516954,
+            "p95_seconds": 0.13312466662777442,
+            "p99_seconds": 0.2843454177856813
+          },
+          "3": {
+            "n": 550830,
+            "mean_seconds": 0.08655433292803366,
+            "p50_seconds": 0.07383251290104412,
+            "p80_seconds": 0.08548512575628367,
+            "p90_seconds": 0.1071904654349262,
+            "p95_seconds": 0.14513707870684045,
+            "p99_seconds": 0.3071967360534629
+          },
+          "4": {
+            "n": 382860,
+            "mean_seconds": 0.09205763991145413,
+            "p50_seconds": 0.07851181334263775,
+            "p80_seconds": 0.09319310785740238,
+            "p90_seconds": 0.11852955410901148,
+            "p95_seconds": 0.1582170013372707,
+            "p99_seconds": 0.32920527077660466
+          },
+          "5": {
+            "n": 278670,
+            "mean_seconds": 0.09686424174789937,
+            "p50_seconds": 0.08306969480710263,
+            "p80_seconds": 0.10058692898343916,
+            "p90_seconds": 0.12933626730262437,
+            "p95_seconds": 0.17026040495454658,
+            "p99_seconds": 0.33255108526627375
+          },
+          "6": {
+            "n": 211160,
+            "mean_seconds": 0.10275173954578899,
+            "p50_seconds": 0.08800223447057128,
+            "p80_seconds": 0.10884660324776733,
+            "p90_seconds": 0.14070549845634928,
+            "p95_seconds": 0.182282793771945,
+            "p99_seconds": 0.34469234573502394
+          },
+          "7": {
+            "n": 163280,
+            "mean_seconds": 0.10858426449624321,
+            "p50_seconds": 0.09247902844052194,
+            "p80_seconds": 0.11720774301255954,
+            "p90_seconds": 0.15161388941506876,
+            "p95_seconds": 0.1954807389951569,
+            "p99_seconds": 0.369162302054414
+          },
+          "8": {
+            "n": 129960,
+            "mean_seconds": 0.1127158885881306,
+            "p50_seconds": 0.09687982941744586,
+            "p80_seconds": 0.12447483839533757,
+            "p90_seconds": 0.15965619823257665,
+            "p95_seconds": 0.20466209364949595,
+            "p99_seconds": 0.3873614395991834
+          },
+          "9": {
+            "n": 105920,
+            "mean_seconds": 0.11808812895751535,
+            "p50_seconds": 0.10126046465306249,
+            "p80_seconds": 0.1328065998632169,
+            "p90_seconds": 0.16989572349387516,
+            "p95_seconds": 0.21516037716344202,
+            "p99_seconds": 0.40995992622772004
+          },
+          "10": {
+            "n": 87100,
+            "mean_seconds": 0.12249697952206784,
+            "p50_seconds": 0.10569162037426859,
+            "p80_seconds": 0.14083222419960806,
+            "p90_seconds": 0.1775631618477368,
+            "p95_seconds": 0.22077642923486634,
+            "p99_seconds": 0.427413266945854
+          },
+          "11-20": {
+            "n": 392080,
+            "mean_seconds": 0.14323198300086373,
+            "p50_seconds": 0.12217573192179784,
+            "p80_seconds": 0.17390191279513056,
+            "p90_seconds": 0.21909503117923051,
+            "p95_seconds": 0.27766652513509515,
+            "p99_seconds": 0.48526686042113953
+          },
+          "21+": {
+            "n": 202910,
+            "mean_seconds": 0.21519771327622778,
+            "p50_seconds": 0.17633283951341652,
+            "p80_seconds": 0.2829350896320933,
+            "p90_seconds": 0.37331665642809075,
+            "p95_seconds": 0.47926574888309403,
+            "p99_seconds": 0.799649239380486
+          }
+        },
+        "ttft_by_session_type": {
+          "single": {
+            "n": 1647690,
+            "mean_seconds": 0.08411675158249349,
+            "p50_seconds": 0.06597275707851444,
+            "p80_seconds": 0.08621427641298392,
+            "p90_seconds": 0.0886602743710897,
+            "p95_seconds": 0.11925297347029665,
+            "p99_seconds": 0.3831371589795626
+          },
+          "multi": {
+            "n": 4237330,
+            "mean_seconds": 0.10116613109785236,
+            "p50_seconds": 0.07614669061440366,
+            "p80_seconds": 0.11190542738693204,
+            "p90_seconds": 0.15706776649746468,
+            "p95_seconds": 0.21671887038945128,
+            "p99_seconds": 0.4387570255921416
+          }
+        }
+      }
+    },
+    "fixed_3": {
+      "k": 3,
+      "seeds": [
+        42,
+        1042,
+        2042,
+        3042,
+        4042,
+        5042,
+        6042,
+        7042,
+        8042,
+        9042
+      ],
+      "elapsed_seconds": 180.48443794250488,
+      "session": {
+        "length_buckets": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11-20",
+          "21+"
+        ],
+        "turn_buckets": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11-20",
+          "21+"
+        ],
+        "by_length": {
+          "1": {
+            "n_sessions": 1647690,
+            "n_fully_available": 1647690,
+            "availability": 1.0,
+            "seed_availability_min": 1.0,
+            "seed_availability_max": 1.0
+          },
+          "2": {
+            "n_sessions": 315450,
+            "n_fully_available": 315384,
+            "availability": 0.9997907750832145,
+            "seed_availability_min": 0.9997146932952924,
+            "seed_availability_max": 0.9999048977650975
+          },
+          "3": {
+            "n_sessions": 167970,
+            "n_fully_available": 167850,
+            "availability": 0.9992855867119128,
+            "seed_availability_min": 0.999166517830565,
+            "seed_availability_max": 0.9994641900339346
+          },
+          "4": {
+            "n_sessions": 104190,
+            "n_fully_available": 104036,
+            "availability": 0.9985219310874364,
+            "seed_availability_min": 0.9982723869853153,
+            "seed_availability_max": 0.9987522794893944
+          },
+          "5": {
+            "n_sessions": 67510,
+            "n_fully_available": 67339,
+            "availability": 0.9974670419197156,
+            "seed_availability_min": 0.9968893497259665,
+            "seed_availability_max": 0.9979262331506443
+          },
+          "6": {
+            "n_sessions": 47880,
+            "n_fully_available": 47679,
+            "availability": 0.9958020050125314,
+            "seed_availability_min": 0.9947786131996659,
+            "seed_availability_max": 0.9968671679197995
+          },
+          "7": {
+            "n_sessions": 33320,
+            "n_fully_available": 33175,
+            "availability": 0.9956482593037215,
+            "seed_availability_min": 0.9930972388955582,
+            "seed_availability_max": 0.996998799519808
+          },
+          "8": {
+            "n_sessions": 24040,
+            "n_fully_available": 23882,
+            "availability": 0.9934276206322795,
+            "seed_availability_min": 0.9916805324459235,
+            "seed_availability_max": 0.9945923460898503
+          },
+          "9": {
+            "n_sessions": 18820,
+            "n_fully_available": 18660,
+            "availability": 0.9914984059511158,
+            "seed_availability_min": 0.9893730074388948,
+            "seed_availability_max": 0.9936238044633369
+          },
+          "10": {
+            "n_sessions": 15780,
+            "n_fully_available": 15616,
+            "availability": 0.9896070975918885,
+            "seed_availability_min": 0.9866920152091255,
+            "seed_availability_max": 0.9930291508238276
+          },
+          "11-20": {
+            "n_sessions": 54010,
+            "n_fully_available": 52926,
+            "availability": 0.9799296426587669,
+            "seed_availability_min": 0.9785224958341048,
+            "seed_availability_max": 0.9816700610997964
+          },
+          "21+": {
+            "n_sessions": 17310,
+            "n_fully_available": 16354,
+            "availability": 0.9447718082033507,
+            "seed_availability_min": 0.9347198151357596,
+            "seed_availability_max": 0.951473136915078
+          }
+        },
+        "single_turn": {
+          "n_sessions": 1647690,
+          "n_fully_available": 1647690,
+          "availability": 1.0
+        },
+        "multi_turn": {
+          "n_sessions": 866280,
+          "n_fully_available": 862901,
+          "availability": 0.9960994135845224
+        },
+        "request_by_turn": {
+          "1": {
+            "n_requests": 2513970,
+            "deps_total": 0,
+            "deps_ok": 0,
+            "availability": null,
+            "seed_availability_min": null,
+            "seed_availability_max": null
+          },
+          "2": {
+            "n_requests": 866280,
+            "deps_total": 3100870,
+            "deps_ok": 3100567,
+            "availability": 0.9999022854876212,
+            "seed_availability_min": 0.9998677790426558,
+            "seed_availability_max": 0.9999290521692299
+          },
+          "3": {
+            "n_requests": 550830,
+            "deps_total": 3390130,
+            "deps_ok": 3388988,
+            "availability": 0.999663139761602,
+            "seed_availability_min": 0.9995604888308118,
+            "seed_availability_max": 0.9997345234548528
+          },
+          "4": {
+            "n_requests": 382860,
+            "deps_total": 3290330,
+            "deps_ok": 3289302,
+            "availability": 0.9996875693319515,
+            "seed_availability_min": 0.9994316679481997,
+            "seed_availability_max": 0.9997933337993453
+          },
+          "5": {
+            "n_requests": 278670,
+            "deps_total": 3029640,
+            "deps_ok": 3028693,
+            "availability": 0.9996874216078478,
+            "seed_availability_min": 0.999402569282159,
+            "seed_availability_max": 0.999818460279109
+          },
+          "6": {
+            "n_requests": 211160,
+            "deps_total": 2787460,
+            "deps_ok": 2786004,
+            "availability": 0.9994776606659826,
+            "seed_availability_min": 0.9992394509697,
+            "seed_availability_max": 0.9997165878613504
+          },
+          "7": {
+            "n_requests": 163280,
+            "deps_total": 2532070,
+            "deps_ok": 2530934,
+            "availability": 0.9995513552152981,
+            "seed_availability_min": 0.9994154979917617,
+            "seed_availability_max": 0.9997156476716679
+          },
+          "8": {
+            "n_requests": 129960,
+            "deps_total": 2280270,
+            "deps_ok": 2279885,
+            "availability": 0.9998311603450468,
+            "seed_availability_min": 0.9997456441561745,
+            "seed_availability_max": 0.9999079056427528
+          },
+          "9": {
+            "n_requests": 105920,
+            "deps_total": 2087860,
+            "deps_ok": 2086709,
+            "availability": 0.9994487178259078,
+            "seed_availability_min": 0.9991187148563601,
+            "seed_availability_max": 0.9996359909189313
+          },
+          "10": {
+            "n_requests": 87100,
+            "deps_total": 1888090,
+            "deps_ok": 1886677,
+            "availability": 0.9992516246577229,
+            "seed_availability_min": 0.9991313973380507,
+            "seed_availability_max": 0.9994438824420446
+          },
+          "11-20": {
+            "n_requests": 392080,
+            "deps_total": 11768590,
+            "deps_ok": 11759323,
+            "availability": 0.9992125649716747,
+            "seed_availability_min": 0.9990423661628114,
+            "seed_availability_max": 0.9993610109622308
+          },
+          "21+": {
+            "n_requests": 202910,
+            "deps_total": 12164070,
+            "deps_ok": 12155700,
+            "availability": 0.999311907938708,
+            "seed_availability_min": 0.9992272323325992,
+            "seed_availability_max": 0.9993834300526058
+          }
+        },
+        "ttft_by_turn": {
+          "1": {
+            "n": 2513970,
+            "mean_seconds": 0.08351232437268753,
+            "p50_seconds": 0.06320771590848183,
+            "p80_seconds": 0.08603703018413568,
+            "p90_seconds": 0.09007824420187564,
+            "p95_seconds": 0.13013589192157882,
+            "p99_seconds": 0.42144184149596653
+          },
+          "2": {
+            "n": 866280,
+            "mean_seconds": 0.08113734488029435,
+            "p50_seconds": 0.06927972593806668,
+            "p80_seconds": 0.07802061840335012,
+            "p90_seconds": 0.09748853754438609,
+            "p95_seconds": 0.13310874632938444,
+            "p99_seconds": 0.2841390904004061
+          },
+          "3": {
+            "n": 550830,
+            "mean_seconds": 0.08651243644141605,
+            "p50_seconds": 0.07382741839955664,
+            "p80_seconds": 0.08544479427366909,
+            "p90_seconds": 0.1070991889374371,
+            "p95_seconds": 0.14498509272078697,
+            "p99_seconds": 0.3062638774682268
+          },
+          "4": {
+            "n": 382860,
+            "mean_seconds": 0.09193814521166634,
+            "p50_seconds": 0.07850671884115029,
+            "p80_seconds": 0.09312709160270799,
+            "p90_seconds": 0.11836737911998305,
+            "p95_seconds": 0.15782302645552984,
+            "p99_seconds": 0.32869560821315014
+          },
+          "5": {
+            "n": 278670,
+            "mean_seconds": 0.0967798494094086,
+            "p50_seconds": 0.08306460030561517,
+            "p80_seconds": 0.10050584148892494,
+            "p90_seconds": 0.12906307460408464,
+            "p95_seconds": 0.16989105352167283,
+            "p99_seconds": 0.3311908530689901
+          },
+          "6": {
+            "n": 211160,
+            "mean_seconds": 0.10263277247542228,
+            "p50_seconds": 0.08799459271834009,
+            "p80_seconds": 0.10870480626468874,
+            "p90_seconds": 0.14019902001259926,
+            "p95_seconds": 0.18188266306550394,
+            "p99_seconds": 0.34267534737514366
+          },
+          "7": {
+            "n": 163280,
+            "mean_seconds": 0.10835114413511913,
+            "p50_seconds": 0.09244867369623974,
+            "p80_seconds": 0.1170710405309684,
+            "p90_seconds": 0.15127489272647715,
+            "p95_seconds": 0.19475604604601646,
+            "p99_seconds": 0.36851869232597567
+          },
+          "8": {
+            "n": 129960,
+            "mean_seconds": 0.11240227943363948,
+            "p50_seconds": 0.09681402542739401,
+            "p80_seconds": 0.12423688267792493,
+            "p90_seconds": 0.1591647910286465,
+            "p95_seconds": 0.20376057900079236,
+            "p99_seconds": 0.3847654488830466
+          },
+          "9": {
+            "n": 105920,
+            "mean_seconds": 0.11781448556805946,
+            "p50_seconds": 0.10124518114860012,
+            "p80_seconds": 0.132613093682537,
+            "p90_seconds": 0.1692576370700215,
+            "p95_seconds": 0.21369082552385388,
+            "p99_seconds": 0.40804227057181186
+          },
+          "10": {
+            "n": 87100,
+            "mean_seconds": 0.12204870259068765,
+            "p50_seconds": 0.10559546163993455,
+            "p80_seconds": 0.1404779440065541,
+            "p90_seconds": 0.17708194364678154,
+            "p95_seconds": 0.21870530174040692,
+            "p99_seconds": 0.4221765428955694
+          },
+          "11-20": {
+            "n": 392080,
+            "mean_seconds": 0.14253768999992225,
+            "p50_seconds": 0.12209464442728363,
+            "p80_seconds": 0.17335998510561093,
+            "p90_seconds": 0.2178693788171126,
+            "p95_seconds": 0.27427528466132406,
+            "p99_seconds": 0.4777227515762561
+          },
+          "21+": {
+            "n": 202910,
+            "mean_seconds": 0.21272760007715028,
+            "p50_seconds": 0.17620611377015777,
+            "p80_seconds": 0.28162346753861633,
+            "p90_seconds": 0.3696248403665598,
+            "p95_seconds": 0.4729152393888394,
+            "p99_seconds": 0.7582222319338034
+          }
+        },
+        "ttft_by_session_type": {
+          "single": {
+            "n": 1647690,
+            "mean_seconds": 0.08411675158249349,
+            "p50_seconds": 0.06597275707851444,
+            "p80_seconds": 0.08621427641298392,
+            "p90_seconds": 0.0886602743710897,
+            "p95_seconds": 0.11925297347029665,
+            "p99_seconds": 0.3831371589795626
+          },
+          "multi": {
+            "n": 4237330,
+            "mean_seconds": 0.10091046236808585,
+            "p50_seconds": 0.07614180837755874,
+            "p80_seconds": 0.11181924539093038,
+            "p90_seconds": 0.1567746203222602,
+            "p95_seconds": 0.2159402605703743,
+            "p99_seconds": 0.43538021956426287
+          }
+        }
+      }
+    },
+    "fixed_4": {
+      "k": 4,
+      "seeds": [
+        42,
+        1042,
+        2042,
+        3042,
+        4042,
+        5042,
+        6042,
+        7042,
+        8042,
+        9042
+      ],
+      "elapsed_seconds": 211.2872142791748,
+      "session": {
+        "length_buckets": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11-20",
+          "21+"
+        ],
+        "turn_buckets": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11-20",
+          "21+"
+        ],
+        "by_length": {
+          "1": {
+            "n_sessions": 1647690,
+            "n_fully_available": 1647690,
+            "availability": 1.0,
+            "seed_availability_min": 1.0,
+            "seed_availability_max": 1.0
+          },
+          "2": {
+            "n_sessions": 315450,
+            "n_fully_available": 315419,
+            "availability": 0.9999017276906007,
+            "seed_availability_min": 0.9998414962751625,
+            "seed_availability_max": 0.9999682992550325
+          },
+          "3": {
+            "n_sessions": 167970,
+            "n_fully_available": 167899,
+            "availability": 0.9995773054712151,
+            "seed_availability_min": 0.9993451211525868,
+            "seed_availability_max": 0.9998213966779782
+          },
+          "4": {
+            "n_sessions": 104190,
+            "n_fully_available": 104106,
+            "availability": 0.9991937805931471,
+            "seed_availability_min": 0.9988482579902102,
+            "seed_availability_max": 0.9994241289951051
+          },
+          "5": {
+            "n_sessions": 67510,
+            "n_fully_available": 67404,
+            "availability": 0.9984298622426308,
+            "seed_availability_min": 0.9980743593541698,
+            "seed_availability_max": 0.9989631165753222
+          },
+          "6": {
+            "n_sessions": 47880,
+            "n_fully_available": 47761,
+            "availability": 0.9975146198830409,
+            "seed_availability_min": 0.9964494569757728,
+            "seed_availability_max": 0.9983291562238931
+          },
+          "7": {
+            "n_sessions": 33320,
+            "n_fully_available": 33238,
+            "availability": 0.9975390156062425,
+            "seed_availability_min": 0.9960984393757503,
+            "seed_availability_max": 0.9987995198079231
+          },
+          "8": {
+            "n_sessions": 24040,
+            "n_fully_available": 23967,
+            "availability": 0.996963394342762,
+            "seed_availability_min": 0.9937603993344426,
+            "seed_availability_max": 0.9987520798668885
+          },
+          "9": {
+            "n_sessions": 18820,
+            "n_fully_available": 18736,
+            "availability": 0.9955366631243359,
+            "seed_availability_min": 0.9936238044633369,
+            "seed_availability_max": 0.997874601487779
+          },
+          "10": {
+            "n_sessions": 15780,
+            "n_fully_available": 15682,
+            "availability": 0.9937896070975919,
+            "seed_availability_min": 0.9917617237008872,
+            "seed_availability_max": 0.9961977186311787
+          },
+          "11-20": {
+            "n_sessions": 54010,
+            "n_fully_available": 53339,
+            "availability": 0.9875763747454175,
+            "seed_availability_min": 0.9862988335493427,
+            "seed_availability_max": 0.9888909461210886
+          },
+          "21+": {
+            "n_sessions": 17310,
+            "n_fully_available": 16694,
+            "availability": 0.9644136337377238,
+            "seed_availability_min": 0.9607163489312536,
+            "seed_availability_max": 0.9705372616984402
+          }
+        },
+        "single_turn": {
+          "n_sessions": 1647690,
+          "n_fully_available": 1647690,
+          "availability": 1.0
+        },
+        "multi_turn": {
+          "n_sessions": 866280,
+          "n_fully_available": 864245,
+          "availability": 0.9976508750057718
+        },
+        "request_by_turn": {
+          "1": {
+            "n_requests": 2513970,
+            "deps_total": 0,
+            "deps_ok": 0,
+            "availability": null,
+            "seed_availability_min": null,
+            "seed_availability_max": null
+          },
+          "2": {
+            "n_requests": 866280,
+            "deps_total": 3100870,
+            "deps_ok": 3100710,
+            "availability": 0.9999484015776218,
+            "seed_availability_min": 0.9999226023664326,
+            "seed_availability_max": 0.9999806505916081
+          },
+          "3": {
+            "n_requests": 550830,
+            "deps_total": 3390130,
+            "deps_ok": 3389357,
+            "availability": 0.9997719851451125,
+            "seed_availability_min": 0.9995988354428886,
+            "seed_availability_max": 0.9998997088607221
+          },
+          "4": {
+            "n_requests": 382860,
+            "deps_total": 3290330,
+            "deps_ok": 3289698,
+            "availability": 0.9998079220017445,
+            "seed_availability_min": 0.9997416672491817,
+            "seed_availability_max": 0.9998541179760085
+          },
+          "5": {
+            "n_requests": 278670,
+            "deps_total": 3029640,
+            "deps_ok": 3029118,
+            "availability": 0.9998277023012635,
+            "seed_availability_min": 0.9997458443907526,
+            "seed_availability_max": 0.9999174819450496
+          },
+          "6": {
+            "n_requests": 211160,
+            "deps_total": 2787460,
+            "deps_ok": 2786480,
+            "availability": 0.9996484254482576,
+            "seed_availability_min": 0.9994475257044048,
+            "seed_availability_max": 0.9998242127241288
+          },
+          "7": {
+            "n_requests": 163280,
+            "deps_total": 2532070,
+            "deps_ok": 2531288,
+            "availability": 0.9996911617767281,
+            "seed_availability_min": 0.9995616234938213,
+            "seed_availability_max": 0.9998499251600469
+          },
+          "8": {
+            "n_requests": 129960,
+            "deps_total": 2280270,
+            "deps_ok": 2280122,
+            "availability": 0.9999350954053686,
+            "seed_availability_min": 0.9997894986120065,
+            "seed_availability_max": 0.9999780727720841
+          },
+          "9": {
+            "n_requests": 105920,
+            "deps_total": 2087860,
+            "deps_ok": 2087169,
+            "availability": 0.9996690391118178,
+            "seed_availability_min": 0.9993869320739897,
+            "seed_availability_max": 0.999894628950217
+          },
+          "10": {
+            "n_requests": 87100,
+            "deps_total": 1888090,
+            "deps_ok": 1887065,
+            "availability": 0.9994571233362817,
+            "seed_availability_min": 0.9992161390611677,
+            "seed_availability_max": 0.9996133658882786
+          },
+          "11-20": {
+            "n_requests": 392080,
+            "deps_total": 11768590,
+            "deps_ok": 11762086,
+            "availability": 0.9994473424598869,
+            "seed_availability_min": 0.9993635601206262,
+            "seed_availability_max": 0.9995470995250918
+          },
+          "21+": {
+            "n_requests": 202910,
+            "deps_total": 12164070,
+            "deps_ok": 12158283,
+            "availability": 0.9995242546285906,
+            "seed_availability_min": 0.999376031213237,
+            "seed_availability_max": 0.999619370819142
+          }
+        },
+        "ttft_by_turn": {
+          "1": {
+            "n": 2513970,
+            "mean_seconds": 0.08351232437268753,
+            "p50_seconds": 0.06320771590848183,
+            "p80_seconds": 0.08603703018413568,
+            "p90_seconds": 0.09007824420187564,
+            "p95_seconds": 0.13013589192157882,
+            "p99_seconds": 0.42144184149596653
+          },
+          "2": {
+            "n": 866280,
+            "mean_seconds": 0.08113507995865495,
+            "p50_seconds": 0.06927972593806668,
+            "p80_seconds": 0.07801552390186267,
+            "p90_seconds": 0.09747715982939988,
+            "p95_seconds": 0.13309876959105205,
+            "p99_seconds": 0.2841390904004061
+          },
+          "3": {
+            "n": 550830,
+            "mean_seconds": 0.08649714440804196,
+            "p50_seconds": 0.07382741839955664,
+            "p80_seconds": 0.08543948750753912,
+            "p90_seconds": 0.10707923546077236,
+            "p95_seconds": 0.1449842436622168,
+            "p99_seconds": 0.30597688711772253
+          },
+          "4": {
+            "n": 382860,
+            "mean_seconds": 0.09191496020040908,
+            "p50_seconds": 0.07849652983817539,
+            "p80_seconds": 0.09311202036288815,
+            "p90_seconds": 0.11830157512993121,
+            "p95_seconds": 0.15777738820678527,
+            "p99_seconds": 0.32869560821315014
+          },
+          "5": {
+            "n": 278670,
+            "mean_seconds": 0.09673304031026872,
+            "p50_seconds": 0.08305950580412771,
+            "p80_seconds": 0.10046529774166785,
+            "p90_seconds": 0.12899217611254532,
+            "p95_seconds": 0.16949516825814906,
+            "p99_seconds": 0.33065041123196826
+          },
+          "6": {
+            "n": 211160,
+            "mean_seconds": 0.10257888004009862,
+            "p50_seconds": 0.08797187972628909,
+            "p80_seconds": 0.10861374203184215,
+            "p90_seconds": 0.13981417281062058,
+            "p95_seconds": 0.18171051133814314,
+            "p99_seconds": 0.34267534737514366
+          },
+          "7": {
+            "n": 163280,
+            "mean_seconds": 0.10826922466232453,
+            "p50_seconds": 0.0924435791947523,
+            "p80_seconds": 0.1169899530364542,
+            "p90_seconds": 0.15107174946090654,
+            "p95_seconds": 0.19419395261518957,
+            "p99_seconds": 0.3683476061956397
+          },
+          "8": {
+            "n": 129960,
+            "mean_seconds": 0.11232752134169906,
+            "p50_seconds": 0.09680893092590656,
+            "p80_seconds": 0.12417107868787308,
+            "p90_seconds": 0.1589467887878986,
+            "p95_seconds": 0.20331502231024928,
+            "p99_seconds": 0.3846139277670636
+          },
+          "9": {
+            "n": 105920,
+            "mean_seconds": 0.11767766387333152,
+            "p50_seconds": 0.10120973190283047,
+            "p80_seconds": 0.1324409419551762,
+            "p90_seconds": 0.16861445614468035,
+            "p95_seconds": 0.2126634341904617,
+            "p99_seconds": 0.4054644523689599
+          },
+          "10": {
+            "n": 87100,
+            "mean_seconds": 0.12193451664559515,
+            "p50_seconds": 0.10554982339119,
+            "p80_seconds": 0.140315896376311,
+            "p90_seconds": 0.17679834968062433,
+            "p95_seconds": 0.2177834090857535,
+            "p99_seconds": 0.41842380508083155
+          },
+          "11-20": {
+            "n": 392080,
+            "mean_seconds": 0.142129500589278,
+            "p50_seconds": 0.12200867469592451,
+            "p80_seconds": 0.17299042140809462,
+            "p90_seconds": 0.21718607867379947,
+            "p95_seconds": 0.27224915862168153,
+            "p99_seconds": 0.4749449740774716
+          },
+          "21+": {
+            "n": 202910,
+            "mean_seconds": 0.21161923176610511,
+            "p50_seconds": 0.17599851279702733,
+            "p80_seconds": 0.2809053125205459,
+            "p90_seconds": 0.3679179698034867,
+            "p95_seconds": 0.470423178652704,
+            "p99_seconds": 0.7487997374423472
+          }
+        },
+        "ttft_by_session_type": {
+          "single": {
+            "n": 1647690,
+            "mean_seconds": 0.08411675158249349,
+            "p50_seconds": 0.06597275707851444,
+            "p80_seconds": 0.08621427641298392,
+            "p90_seconds": 0.0886602743710897,
+            "p95_seconds": 0.11925297347029665,
+            "p99_seconds": 0.3831371589795626
+          },
+          "multi": {
+            "n": 4237330,
+            "mean_seconds": 0.10079809036973778,
+            "p50_seconds": 0.07614180837755874,
+            "p80_seconds": 0.11177318261290073,
+            "p90_seconds": 0.15661265759787432,
+            "p95_seconds": 0.2156040234722022,
+            "p99_seconds": 0.433971377413239
+          }
+        }
+      }
+    },
+    "fixed_5": {
+      "k": 5,
+      "seeds": [
+        42,
+        1042,
+        2042,
+        3042,
+        4042,
+        5042,
+        6042,
+        7042,
+        8042,
+        9042
+      ],
+      "elapsed_seconds": 245.19517469406128,
+      "session": {
+        "length_buckets": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11-20",
+          "21+"
+        ],
+        "turn_buckets": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11-20",
+          "21+"
+        ],
+        "by_length": {
+          "1": {
+            "n_sessions": 1647690,
+            "n_fully_available": 1647690,
+            "availability": 1.0,
+            "seed_availability_min": 1.0,
+            "seed_availability_max": 1.0
+          },
+          "2": {
+            "n_sessions": 315450,
+            "n_fully_available": 315430,
+            "availability": 0.999936598510065,
+            "seed_availability_min": 0.99987319702013,
+            "seed_availability_max": 0.9999682992550325
+          },
+          "3": {
+            "n_sessions": 167970,
+            "n_fully_available": 167925,
+            "availability": 0.9997320950169674,
+            "seed_availability_min": 0.9995832589152824,
+            "seed_availability_max": 0.9998809311186522
+          },
+          "4": {
+            "n_sessions": 104190,
+            "n_fully_available": 104123,
+            "availability": 0.999356944044534,
+            "seed_availability_min": 0.9991361934926577,
+            "seed_availability_max": 0.9995201074959209
+          },
+          "5": {
+            "n_sessions": 67510,
+            "n_fully_available": 67434,
+            "availability": 0.998874240853207,
+            "seed_availability_min": 0.998518737964746,
+            "seed_availability_max": 0.9991112427788476
+          },
+          "6": {
+            "n_sessions": 47880,
+            "n_fully_available": 47803,
+            "availability": 0.998391812865497,
+            "seed_availability_min": 0.997702589807853,
+            "seed_availability_max": 0.9989557226399332
+          },
+          "7": {
+            "n_sessions": 33320,
+            "n_fully_available": 33270,
+            "availability": 0.998499399759904,
+            "seed_availability_min": 0.9975990396158463,
+            "seed_availability_max": 0.9990996398559424
+          },
+          "8": {
+            "n_sessions": 24040,
+            "n_fully_available": 23988,
+            "availability": 0.9978369384359401,
+            "seed_availability_min": 0.9966722129783694,
+            "seed_availability_max": 0.9987520798668885
+          },
+          "9": {
+            "n_sessions": 18820,
+            "n_fully_available": 18755,
+            "availability": 0.9965462274176408,
+            "seed_availability_min": 0.9946865037194474,
+            "seed_availability_max": 0.997874601487779
+          },
+          "10": {
+            "n_sessions": 15780,
+            "n_fully_available": 15701,
+            "availability": 0.9949936628643853,
+            "seed_availability_min": 0.9936628643852978,
+            "seed_availability_max": 0.9968314321926489
+          },
+          "11-20": {
+            "n_sessions": 54010,
+            "n_fully_available": 53501,
+            "availability": 0.9905758192927235,
+            "seed_availability_min": 0.9887057952231069,
+            "seed_availability_max": 0.9914830586928347
+          },
+          "21+": {
+            "n_sessions": 17310,
+            "n_fully_available": 16854,
+            "availability": 0.9736568457538994,
+            "seed_availability_min": 0.9699595609474292,
+            "seed_availability_max": 0.976891969959561
+          }
+        },
+        "single_turn": {
+          "n_sessions": 1647690,
+          "n_fully_available": 1647690,
+          "availability": 1.0
+        },
+        "multi_turn": {
+          "n_sessions": 866280,
+          "n_fully_available": 864784,
+          "availability": 0.9982730756799187
+        },
+        "request_by_turn": {
+          "1": {
+            "n_requests": 2513970,
+            "deps_total": 0,
+            "deps_ok": 0,
+            "availability": null,
+            "seed_availability_min": null,
+            "seed_availability_max": null
+          },
+          "2": {
+            "n_requests": 866280,
+            "deps_total": 3100870,
+            "deps_ok": 3100773,
+            "availability": 0.9999687184564332,
+            "seed_availability_min": 0.9999484015776218,
+            "seed_availability_max": 0.9999806505916081
+          },
+          "3": {
+            "n_requests": 550830,
+            "deps_total": 3390130,
+            "deps_ok": 3389560,
+            "availability": 0.9998318648547401,
+            "seed_availability_min": 0.9997109255397285,
+            "seed_availability_max": 0.9999292062546274
+          },
+          "4": {
+            "n_requests": 382860,
+            "deps_total": 3290330,
+            "deps_ok": 3289880,
+            "availability": 0.999863235602508,
+            "seed_availability_min": 0.9998024514258448,
+            "seed_availability_max": 0.9999149021526716
+          },
+          "5": {
+            "n_requests": 278670,
+            "deps_total": 3029640,
+            "deps_ok": 3029285,
+            "availability": 0.9998828243619704,
+            "seed_availability_min": 0.999801956668119,
+            "seed_availability_max": 0.9999306848338416
+          },
+          "6": {
+            "n_requests": 211160,
+            "deps_total": 2787460,
+            "deps_ok": 2786723,
+            "availability": 0.999735601587108,
+            "seed_availability_min": 0.999555150567183,
+            "seed_availability_max": 0.9998636751738141
+          },
+          "7": {
+            "n_requests": 163280,
+            "deps_total": 2532070,
+            "deps_ok": 2531462,
+            "availability": 0.9997598802560751,
+            "seed_availability_min": 0.9996603569411588,
+            "seed_availability_max": 0.9998854692010885
+          },
+          "8": {
+            "n_requests": 129960,
+            "deps_total": 2280270,
+            "deps_ok": 2280186,
+            "availability": 0.9999631622571011,
+            "seed_availability_min": 0.9998465094045881,
+            "seed_availability_max": 1.0
+          },
+          "9": {
+            "n_requests": 105920,
+            "deps_total": 2087860,
+            "deps_ok": 2087369,
+            "availability": 0.9997648309752569,
+            "seed_availability_min": 0.9996647284779631,
+            "seed_availability_max": 0.9999137873229048
+          },
+          "10": {
+            "n_requests": 87100,
+            "deps_total": 1888090,
+            "deps_ok": 1887214,
+            "availability": 0.9995360390659344,
+            "seed_availability_min": 0.9993273625727587,
+            "seed_availability_max": 0.9996981076113957
+          },
+          "11-20": {
+            "n_requests": 392080,
+            "deps_total": 11768590,
+            "deps_ok": 11763539,
+            "availability": 0.9995708066981686,
+            "seed_availability_min": 0.9994901683209289,
+            "seed_availability_max": 0.9996635110918131
+          },
+          "21+": {
+            "n_requests": 202910,
+            "deps_total": 12164070,
+            "deps_ok": 12159807,
+            "availability": 0.9996495416419011,
+            "seed_availability_min": 0.9995338731197699,
+            "seed_availability_max": 0.9997245987568306
+          }
+        },
+        "ttft_by_turn": {
+          "1": {
+            "n": 2513970,
+            "mean_seconds": 0.08351232437268753,
+            "p50_seconds": 0.06320771590848183,
+            "p80_seconds": 0.08603703018413568,
+            "p90_seconds": 0.09007824420187564,
+            "p95_seconds": 0.13013589192157882,
+            "p99_seconds": 0.42144184149596653
+          },
+          "2": {
+            "n": 866280,
+            "mean_seconds": 0.0811345176332824,
+            "p50_seconds": 0.06927972593806668,
+            "p80_seconds": 0.07801552390186267,
+            "p90_seconds": 0.09747715982939988,
+            "p95_seconds": 0.13309876959105205,
+            "p99_seconds": 0.2841390904004061
+          },
+          "3": {
+            "n": 550830,
+            "mean_seconds": 0.08649413513239809,
+            "p50_seconds": 0.07382741839955664,
+            "p80_seconds": 0.08543460527069419,
+            "p90_seconds": 0.1070790231961298,
+            "p95_seconds": 0.1449842436622168,
+            "p99_seconds": 0.30597688711772253
+          },
+          "4": {
+            "n": 382860,
+            "mean_seconds": 0.09190299659322827,
+            "p50_seconds": 0.07848655309984302,
+            "p80_seconds": 0.09310183135991325,
+            "p90_seconds": 0.11826612588416156,
+            "p95_seconds": 0.15773684445952818,
+            "p99_seconds": 0.32869560821315014
+          },
+          "5": {
+            "n": 278670,
+            "mean_seconds": 0.09672437285778276,
+            "p50_seconds": 0.08305950580412771,
+            "p80_seconds": 0.10044003749887309,
+            "p90_seconds": 0.12895672686677567,
+            "p95_seconds": 0.1694854037844592,
+            "p99_seconds": 0.33065041123196826
+          },
+          "6": {
+            "n": 211160,
+            "mean_seconds": 0.10255962358728678,
+            "p50_seconds": 0.08797187972628909,
+            "p80_seconds": 0.10856810378309759,
+            "p90_seconds": 0.13977341679872096,
+            "p95_seconds": 0.18171051133814314,
+            "p99_seconds": 0.34267534737514366
+          },
+          "7": {
+            "n": 163280,
+            "mean_seconds": 0.10823545411587661,
+            "p50_seconds": 0.0924435791947523,
+            "p80_seconds": 0.11694940928919709,
+            "p90_seconds": 0.15103163024293453,
+            "p95_seconds": 0.19411244059139027,
+            "p99_seconds": 0.3683476061956397
+          },
+          "8": {
+            "n": 129960,
+            "mean_seconds": 0.1123083632791405,
+            "p50_seconds": 0.09680893092590656,
+            "p80_seconds": 0.1241407239435909,
+            "p90_seconds": 0.15876996708833546,
+            "p95_seconds": 0.20272681957805747,
+            "p99_seconds": 0.3846139277670636
+          },
+          "9": {
+            "n": 105920,
+            "mean_seconds": 0.11760970015568886,
+            "p50_seconds": 0.10117428265706083,
+            "p80_seconds": 0.13241037494625146,
+            "p90_seconds": 0.16844230441731955,
+            "p95_seconds": 0.21243036070989396,
+            "p99_seconds": 0.40525685139582945
+          },
+          "10": {
+            "n": 87100,
+            "mean_seconds": 0.12188037541856829,
+            "p50_seconds": 0.10554982339119,
+            "p80_seconds": 0.14028541427324348,
+            "p90_seconds": 0.1765960554736239,
+            "p95_seconds": 0.21772291186183163,
+            "p99_seconds": 0.41842380508083155
+          },
+          "11-20": {
+            "n": 392080,
+            "mean_seconds": 0.14201428263557384,
+            "p50_seconds": 0.12199848569294959,
+            "p80_seconds": 0.17293459415637513,
+            "p90_seconds": 0.21702899818625848,
+            "p95_seconds": 0.2715429332967081,
+            "p99_seconds": 0.47340133982663957
+          },
+          "21+": {
+            "n": 202910,
+            "mean_seconds": 0.2110881379224082,
+            "p50_seconds": 0.17595287454828276,
+            "p80_seconds": 0.28071685838842525,
+            "p90_seconds": 0.3668243499507575,
+            "p95_seconds": 0.46822574994427085,
+            "p99_seconds": 0.7416631887164602
+          }
+        },
+        "ttft_by_session_type": {
+          "single": {
+            "n": 1647690,
+            "mean_seconds": 0.08411675158249349,
+            "p50_seconds": 0.06597275707851444,
+            "p80_seconds": 0.08621427641298392,
+            "p90_seconds": 0.0886602743710897,
+            "p95_seconds": 0.11925297347029665,
+            "p99_seconds": 0.3831371589795626
+          },
+          "multi": {
+            "n": 4237330,
+            "mean_seconds": 0.10075417973961799,
+            "p50_seconds": 0.07613671387607128,
+            "p80_seconds": 0.11176363040385345,
+            "p90_seconds": 0.1565721138506172,
+            "p95_seconds": 0.21550977511965103,
+            "p99_seconds": 0.4330443901070317
+          }
+        }
+      }
+    },
+    "fixed_6": {
+      "k": 6,
+      "seeds": [
+        42,
+        1042,
+        2042,
+        3042,
+        4042,
+        5042,
+        6042,
+        7042,
+        8042,
+        9042
+      ],
+      "elapsed_seconds": 280.6170539855957,
+      "session": {
+        "length_buckets": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11-20",
+          "21+"
+        ],
+        "turn_buckets": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11-20",
+          "21+"
+        ],
+        "by_length": {
+          "1": {
+            "n_sessions": 1647690,
+            "n_fully_available": 1647690,
+            "availability": 1.0,
+            "seed_availability_min": 1.0,
+            "seed_availability_max": 1.0
+          },
+          "2": {
+            "n_sessions": 315450,
+            "n_fully_available": 315436,
+            "availability": 0.9999556189570455,
+            "seed_availability_min": 0.999936598510065,
+            "seed_availability_max": 0.9999682992550325
+          },
+          "3": {
+            "n_sessions": 167970,
+            "n_fully_available": 167935,
+            "availability": 0.9997916294576412,
+            "seed_availability_min": 0.9997023277966304,
+            "seed_availability_max": 0.9998809311186522
+          },
+          "4": {
+            "n_sessions": 104190,
+            "n_fully_available": 104143,
+            "availability": 0.9995489010461657,
+            "seed_availability_min": 0.9994241289951051,
+            "seed_availability_max": 0.9997120644975526
+          },
+          "5": {
+            "n_sessions": 67510,
+            "n_fully_available": 67458,
+            "availability": 0.999229743741668,
+            "seed_availability_min": 0.9989631165753222,
+            "seed_availability_max": 0.9994074951858983
+          },
+          "6": {
+            "n_sessions": 47880,
+            "n_fully_available": 47824,
+            "availability": 0.9988304093567252,
+            "seed_availability_min": 0.9983291562238931,
+            "seed_availability_max": 0.9995822890559732
+          },
+          "7": {
+            "n_sessions": 33320,
+            "n_fully_available": 33274,
+            "availability": 0.9986194477791116,
+            "seed_availability_min": 0.9978991596638656,
+            "seed_availability_max": 0.9990996398559424
+          },
+          "8": {
+            "n_sessions": 24040,
+            "n_fully_available": 23997,
+            "availability": 0.9982113144758735,
+            "seed_availability_min": 0.9970881863560732,
+            "seed_availability_max": 0.9987520798668885
+          },
+          "9": {
+            "n_sessions": 18820,
+            "n_fully_available": 18767,
+            "availability": 0.9971838469713071,
+            "seed_availability_min": 0.9957492029755579,
+            "seed_availability_max": 0.9984059511158342
+          },
+          "10": {
+            "n_sessions": 15780,
+            "n_fully_available": 15723,
+            "availability": 0.9963878326996197,
+            "seed_availability_min": 0.9949302915082383,
+            "seed_availability_max": 0.9974651457541192
+          },
+          "11-20": {
+            "n_sessions": 54010,
+            "n_fully_available": 53636,
+            "availability": 0.9930753564154786,
+            "seed_availability_min": 0.9922236622847621,
+            "seed_availability_max": 0.9938900203665988
+          },
+          "21+": {
+            "n_sessions": 17310,
+            "n_fully_available": 16961,
+            "availability": 0.979838243789717,
+            "seed_availability_min": 0.975736568457539,
+            "seed_availability_max": 0.9826689774696707
+          }
+        },
+        "single_turn": {
+          "n_sessions": 1647690,
+          "n_fully_available": 1647690,
+          "availability": 1.0
+        },
+        "multi_turn": {
+          "n_sessions": 866280,
+          "n_fully_available": 865154,
+          "availability": 0.998700189315233
+        },
+        "request_by_turn": {
+          "1": {
+            "n_requests": 2513970,
+            "deps_total": 0,
+            "deps_ok": 0,
+            "availability": null,
+            "seed_availability_min": null,
+            "seed_availability_max": null
+          },
+          "2": {
+            "n_requests": 866280,
+            "deps_total": 3100870,
+            "deps_ok": 3100804,
+            "availability": 0.999978715650769,
+            "seed_availability_min": 0.9999548513804191,
+            "seed_availability_max": 0.9999935501972027
+          },
+          "3": {
+            "n_requests": 550830,
+            "deps_total": 3390130,
+            "deps_ok": 3389682,
+            "availability": 0.9998678516753045,
+            "seed_availability_min": 0.9997551716305865,
+            "seed_availability_max": 0.9999587036485327
+          },
+          "4": {
+            "n_requests": 382860,
+            "deps_total": 3290330,
+            "deps_ok": 3289965,
+            "availability": 0.9998890688775898,
+            "seed_availability_min": 0.999845000349509,
+            "seed_availability_max": 0.9999361766145037
+          },
+          "5": {
+            "n_requests": 278670,
+            "deps_total": 3029640,
+            "deps_ok": 3029344,
+            "availability": 0.9999022986229387,
+            "seed_availability_min": 0.999821761001307,
+            "seed_availability_max": 0.9999438877226338
+          },
+          "6": {
+            "n_requests": 211160,
+            "deps_total": 2787460,
+            "deps_ok": 2786920,
+            "availability": 0.999806275246999,
+            "seed_availability_min": 0.9996699504208132,
+            "seed_availability_max": 0.9999174876052033
+          },
+          "7": {
+            "n_requests": 163280,
+            "deps_total": 2532070,
+            "deps_ok": 2531564,
+            "availability": 0.9998001635025888,
+            "seed_availability_min": 0.9997235463474549,
+            "seed_availability_max": 0.9999012665526624
+          },
+          "8": {
+            "n_requests": 129960,
+            "deps_total": 2280270,
+            "deps_ok": 2280194,
+            "availability": 0.9999666706135677,
+            "seed_availability_min": 0.999868436632504,
+            "seed_availability_max": 1.0
+          },
+          "9": {
+            "n_requests": 105920,
+            "deps_total": 2087860,
+            "deps_ok": 2087486,
+            "availability": 0.9998208692153688,
+            "seed_availability_min": 0.9997174140028546,
+            "seed_availability_max": 0.9999329456955927
+          },
+          "10": {
+            "n_requests": 87100,
+            "deps_total": 1888090,
+            "deps_ok": 1887327,
+            "availability": 0.9995958879078858,
+            "seed_availability_min": 0.9994491787997394,
+            "seed_availability_max": 0.999745774830649
+          },
+          "11-20": {
+            "n_requests": 392080,
+            "deps_total": 11768590,
+            "deps_ok": 11764509,
+            "availability": 0.9996532294862851,
+            "seed_availability_min": 0.999577689425836,
+            "seed_availability_max": 0.9997195925765109
+          },
+          "21+": {
+            "n_requests": 202910,
+            "deps_total": 12164070,
+            "deps_ok": 12160815,
+            "availability": 0.9997324086428309,
+            "seed_availability_min": 0.9996243033787211,
+            "seed_availability_max": 0.9997920104044123
+          }
+        },
+        "ttft_by_turn": {
+          "1": {
+            "n": 2513970,
+            "mean_seconds": 0.08351232437268753,
+            "p50_seconds": 0.06320771590848183,
+            "p80_seconds": 0.08603703018413568,
+            "p90_seconds": 0.09007824420187564,
+            "p95_seconds": 0.13013589192157882,
+            "p99_seconds": 0.42144184149596653
+          },
+          "2": {
+            "n": 866280,
+            "mean_seconds": 0.08113395530790986,
+            "p50_seconds": 0.06927972593806668,
+            "p80_seconds": 0.07801552390186267,
+            "p90_seconds": 0.09747715982939988,
+            "p95_seconds": 0.13308327382194715,
+            "p99_seconds": 0.2841390904004061
+          },
+          "3": {
+            "n": 550830,
+            "mean_seconds": 0.08649095389814598,
+            "p50_seconds": 0.07382741839955664,
+            "p80_seconds": 0.08543460527069419,
+            "p90_seconds": 0.10707414095928489,
+            "p95_seconds": 0.14496429018555204,
+            "p99_seconds": 0.30593506978261015
+          },
+          "4": {
+            "n": 382860,
+            "mean_seconds": 0.09189743006994625,
+            "p50_seconds": 0.07848655309984302,
+            "p80_seconds": 0.09309164235693834,
+            "p90_seconds": 0.11820520413095463,
+            "p95_seconds": 0.15771604192429325,
+            "p99_seconds": 0.32869560821315014
+          },
+          "5": {
+            "n": 278670,
+            "mean_seconds": 0.09671769624872492,
+            "p50_seconds": 0.08305950580412771,
+            "p80_seconds": 0.10043494299738565,
+            "p90_seconds": 0.12888073387374893,
+            "p95_seconds": 0.1694752147814843,
+            "p99_seconds": 0.33065041123196826
+          },
+          "6": {
+            "n": 211160,
+            "mean_seconds": 0.1025427061046168,
+            "p50_seconds": 0.08796678522480163,
+            "p80_seconds": 0.10855770251548014,
+            "p90_seconds": 0.13971801407628656,
+            "p95_seconds": 0.18153878414006747,
+            "p99_seconds": 0.34267534737514366
+          },
+          "7": {
+            "n": 163280,
+            "mean_seconds": 0.10822405914621623,
+            "p50_seconds": 0.0924435791947523,
+            "p80_seconds": 0.11691701674432009,
+            "p90_seconds": 0.15102674800608962,
+            "p95_seconds": 0.1937624058412536,
+            "p99_seconds": 0.3674588278186536
+          },
+          "8": {
+            "n": 129960,
+            "mean_seconds": 0.11229430709193718,
+            "p50_seconds": 0.09680893092590656,
+            "p80_seconds": 0.1241407239435909,
+            "p90_seconds": 0.15876996708833546,
+            "p95_seconds": 0.2025243131064145,
+            "p99_seconds": 0.3846139277670636
+          },
+          "9": {
+            "n": 105920,
+            "mean_seconds": 0.11758223361566413,
+            "p50_seconds": 0.10116918815557337,
+            "p80_seconds": 0.13237513796512435,
+            "p90_seconds": 0.16838159492875518,
+            "p95_seconds": 0.21229365822830282,
+            "p99_seconds": 0.40525685139582945
+          },
+          "10": {
+            "n": 87100,
+            "mean_seconds": 0.12183058413230685,
+            "p50_seconds": 0.10552456314839526,
+            "p80_seconds": 0.14025505952896128,
+            "p90_seconds": 0.17650499124077731,
+            "p95_seconds": 0.21727204840515857,
+            "p99_seconds": 0.41819159134109535
+          },
+          "11-20": {
+            "n": 392080,
+            "mean_seconds": 0.14192682949952884,
+            "p50_seconds": 0.12197322545015486,
+            "p80_seconds": 0.17283334092055366,
+            "p90_seconds": 0.21688189443704992,
+            "p95_seconds": 0.2711553265043099,
+            "p99_seconds": 0.47234741466259744
+          },
+          "21+": {
+            "n": 202910,
+            "mean_seconds": 0.21069011763033077,
+            "p50_seconds": 0.17588197605674347,
+            "p80_seconds": 0.2806359831585536,
+            "p90_seconds": 0.36644417272098123,
+            "p95_seconds": 0.4669582802470406,
+            "p99_seconds": 0.7336002896283599
+          }
+        },
+        "ttft_by_session_type": {
+          "single": {
+            "n": 1647690,
+            "mean_seconds": 0.08411675158249349,
+            "p50_seconds": 0.06597275707851444,
+            "p80_seconds": 0.08621427641298392,
+            "p90_seconds": 0.0886602743710897,
+            "p95_seconds": 0.11925297347029665,
+            "p99_seconds": 0.3831371589795626
+          },
+          "multi": {
+            "n": 4237330,
+            "mean_seconds": 0.10072213412867635,
+            "p50_seconds": 0.07613671387607128,
+            "p80_seconds": 0.11174346466254617,
+            "p90_seconds": 0.15654154684169247,
+            "p95_seconds": 0.2154439711295992,
+            "p99_seconds": 0.4327083652735022
+          }
+        }
+      }
+    },
+    "fixed_7": {
+      "k": 7,
+      "seeds": [
+        42,
+        1042,
+        2042,
+        3042,
+        4042,
+        5042,
+        6042,
+        7042,
+        8042,
+        9042
+      ],
+      "elapsed_seconds": 311.760954618454,
+      "session": {
+        "length_buckets": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11-20",
+          "21+"
+        ],
+        "turn_buckets": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11-20",
+          "21+"
+        ],
+        "by_length": {
+          "1": {
+            "n_sessions": 1647690,
+            "n_fully_available": 1647690,
+            "availability": 1.0,
+            "seed_availability_min": 1.0,
+            "seed_availability_max": 1.0
+          },
+          "2": {
+            "n_sessions": 315450,
+            "n_fully_available": 315440,
+            "availability": 0.9999682992550325,
+            "seed_availability_min": 0.999936598510065,
+            "seed_availability_max": 1.0
+          },
+          "3": {
+            "n_sessions": 167970,
+            "n_fully_available": 167943,
+            "availability": 0.9998392570101804,
+            "seed_availability_min": 0.9997618622373042,
+            "seed_availability_max": 0.999940465559326
+          },
+          "4": {
+            "n_sessions": 104190,
+            "n_fully_available": 104146,
+            "availability": 0.9995776945964104,
+            "seed_availability_min": 0.9994241289951051,
+            "seed_availability_max": 0.9997120644975526
+          },
+          "5": {
+            "n_sessions": 67510,
+            "n_fully_available": 67470,
+            "availability": 0.9994074951858983,
+            "seed_availability_min": 0.9991112427788476,
+            "seed_availability_max": 0.9997037475929492
+          },
+          "6": {
+            "n_sessions": 47880,
+            "n_fully_available": 47834,
+            "availability": 0.9990392648287385,
+            "seed_availability_min": 0.9981203007518797,
+            "seed_availability_max": 0.9993734335839599
+          },
+          "7": {
+            "n_sessions": 33320,
+            "n_fully_available": 33290,
+            "availability": 0.9990996398559424,
+            "seed_availability_min": 0.998499399759904,
+            "seed_availability_max": 1.0
+          },
+          "8": {
+            "n_sessions": 24040,
+            "n_fully_available": 24007,
+            "availability": 0.9986272878535774,
+            "seed_availability_min": 0.9979201331114809,
+            "seed_availability_max": 0.9991680532445923
+          },
+          "9": {
+            "n_sessions": 18820,
+            "n_fully_available": 18781,
+            "availability": 0.9979277364505845,
+            "seed_availability_min": 0.9973432518597237,
+            "seed_availability_max": 0.9994686503719448
+          },
+          "10": {
+            "n_sessions": 15780,
+            "n_fully_available": 15728,
+            "availability": 0.9967046894803548,
+            "seed_availability_min": 0.9955640050697085,
+            "seed_availability_max": 0.9980988593155894
+          },
+          "11-20": {
+            "n_sessions": 54010,
+            "n_fully_available": 53708,
+            "availability": 0.994408442880948,
+            "seed_availability_min": 0.9931494167746714,
+            "seed_availability_max": 0.99500092575449
+          },
+          "21+": {
+            "n_sessions": 17310,
+            "n_fully_available": 17021,
+            "availability": 0.9833044482957828,
+            "seed_availability_min": 0.9803581744656268,
+            "seed_availability_max": 0.9861351819757366
+          }
+        },
+        "single_turn": {
+          "n_sessions": 1647690,
+          "n_fully_available": 1647690,
+          "availability": 1.0
+        },
+        "multi_turn": {
+          "n_sessions": 866280,
+          "n_fully_available": 865368,
+          "availability": 0.9989472226070093
+        },
+        "request_by_turn": {
+          "1": {
+            "n_requests": 2513970,
+            "deps_total": 0,
+            "deps_ok": 0,
+            "availability": null,
+            "seed_availability_min": null,
+            "seed_availability_max": null
+          },
+          "2": {
+            "n_requests": 866280,
+            "deps_total": 3100870,
+            "deps_ok": 3100827,
+            "availability": 0.9999861329239859,
+            "seed_availability_min": 0.999964526084615,
+            "seed_availability_max": 0.9999967750986014
+          },
+          "3": {
+            "n_requests": 550830,
+            "deps_total": 3390130,
+            "deps_ok": 3389776,
+            "availability": 0.9998955792255754,
+            "seed_availability_min": 0.9998023674608348,
+            "seed_availability_max": 0.9999616533879232
+          },
+          "4": {
+            "n_requests": 382860,
+            "deps_total": 3290330,
+            "deps_ok": 3290019,
+            "availability": 0.9999054806052888,
+            "seed_availability_min": 0.9998753924378406,
+            "seed_availability_max": 0.9999513726586695
+          },
+          "5": {
+            "n_requests": 278670,
+            "deps_total": 3029640,
+            "deps_ok": 3029432,
+            "availability": 0.9999313449782813,
+            "seed_availability_min": 0.9998514675010892,
+            "seed_availability_max": 0.9999801956668118
+          },
+          "6": {
+            "n_requests": 211160,
+            "deps_total": 2787460,
+            "deps_ok": 2787032,
+            "availability": 0.9998464551957696,
+            "seed_availability_min": 0.9997094128704986,
+            "seed_availability_max": 0.999935425082333
+          },
+          "7": {
+            "n_requests": 163280,
+            "deps_total": 2532070,
+            "deps_ok": 2531633,
+            "availability": 0.9998274139340539,
+            "seed_availability_min": 0.9997393436990288,
+            "seed_availability_max": 0.9999131145663429
+          },
+          "8": {
+            "n_requests": 129960,
+            "deps_total": 2280270,
+            "deps_ok": 2280200,
+            "availability": 0.9999693018809176,
+            "seed_availability_min": 0.9998596657413377,
+            "seed_availability_max": 1.0
+          },
+          "9": {
+            "n_requests": 105920,
+            "deps_total": 2087860,
+            "deps_ok": 2087642,
+            "availability": 0.9998955868688514,
+            "seed_availability_min": 0.9998132058662937,
+            "seed_availability_max": 0.9999521040682804
+          },
+          "10": {
+            "n_requests": 87100,
+            "deps_total": 1888090,
+            "deps_ok": 1887399,
+            "availability": 0.9996340216832884,
+            "seed_availability_min": 0.9994544751574342,
+            "seed_availability_max": 0.9998146274806815
+          },
+          "11-20": {
+            "n_requests": 392080,
+            "deps_total": 11768590,
+            "deps_ok": 11765104,
+            "availability": 0.9997037877944597,
+            "seed_availability_min": 0.9996439675441153,
+            "seed_availability_max": 0.9997603791108366
+          },
+          "21+": {
+            "n_requests": 202910,
+            "deps_total": 12164070,
+            "deps_ok": 12161378,
+            "availability": 0.9997786924935487,
+            "seed_availability_min": 0.9996769173475654,
+            "seed_availability_max": 0.9998470906530462
+          }
+        },
+        "ttft_by_turn": {
+          "1": {
+            "n": 2513970,
+            "mean_seconds": 0.08351232437268753,
+            "p50_seconds": 0.06320771590848183,
+            "p80_seconds": 0.08603703018413568,
+            "p90_seconds": 0.09007824420187564,
+            "p95_seconds": 0.13013589192157882,
+            "p99_seconds": 0.42144184149596653
+          },
+          "2": {
+            "n": 866280,
+            "mean_seconds": 0.08113368976537284,
+            "p50_seconds": 0.06927972593806668,
+            "p80_seconds": 0.07801042940037521,
+            "p90_seconds": 0.09747715982939988,
+            "p95_seconds": 0.13308327382194715,
+            "p99_seconds": 0.2841390904004061
+          },
+          "3": {
+            "n": 550830,
+            "mean_seconds": 0.08649030291198627,
+            "p50_seconds": 0.07382741839955664,
+            "p80_seconds": 0.08543460527069419,
+            "p90_seconds": 0.10706904645779744,
+            "p95_seconds": 0.14496429018555204,
+            "p99_seconds": 0.30593506978261015
+          },
+          "4": {
+            "n": 382860,
+            "mean_seconds": 0.09189546853317068,
+            "p50_seconds": 0.07848655309984302,
+            "p80_seconds": 0.09308166561860597,
+            "p90_seconds": 0.1182003218941097,
+            "p95_seconds": 0.15771604192429325,
+            "p99_seconds": 0.32869560821315014
+          },
+          "5": {
+            "n": 278670,
+            "mean_seconds": 0.09671296192593846,
+            "p50_seconds": 0.08305950580412771,
+            "p80_seconds": 0.10043494299738565,
+            "p90_seconds": 0.12887033260613148,
+            "p95_seconds": 0.1694752147814843,
+            "p99_seconds": 0.33065041123196826
+          },
+          "6": {
+            "n": 211160,
+            "mean_seconds": 0.10253110737596806,
+            "p50_seconds": 0.08796678522480163,
+            "p80_seconds": 0.10854263127566033,
+            "p90_seconds": 0.13965751685236472,
+            "p95_seconds": 0.18153737258019453,
+            "p99_seconds": 0.34267534737514366
+          },
+          "7": {
+            "n": 163280,
+            "mean_seconds": 0.1082158547680608,
+            "p50_seconds": 0.0924435791947523,
+            "p80_seconds": 0.11691396004342744,
+            "p90_seconds": 0.15102144123995964,
+            "p95_seconds": 0.19349399983045304,
+            "p99_seconds": 0.3674588278186536
+          },
+          "8": {
+            "n": 129960,
+            "mean_seconds": 0.11229456739170023,
+            "p50_seconds": 0.09680893092590656,
+            "p80_seconds": 0.1241407239435909,
+            "p90_seconds": 0.15876996708833546,
+            "p95_seconds": 0.2025344384299943,
+            "p99_seconds": 0.3846139277670636
+          },
+          "9": {
+            "n": 105920,
+            "mean_seconds": 0.1175387981570203,
+            "p50_seconds": 0.10116918815557337,
+            "p80_seconds": 0.13237492570048182,
+            "p90_seconds": 0.16832109770483336,
+            "p95_seconds": 0.21222297200140605,
+            "p99_seconds": 0.40525685139582945
+          },
+          "10": {
+            "n": 87100,
+            "mean_seconds": 0.1218107763663214,
+            "p50_seconds": 0.10552456314839526,
+            "p80_seconds": 0.14023485133472544,
+            "p90_seconds": 0.17646911746572258,
+            "p95_seconds": 0.21727204840515857,
+            "p99_seconds": 0.41818924574776595
+          },
+          "11-20": {
+            "n": 392080,
+            "mean_seconds": 0.14185771943444192,
+            "p50_seconds": 0.12195794194569248,
+            "p80_seconds": 0.17279789167478402,
+            "p90_seconds": 0.21678085346587095,
+            "p95_seconds": 0.27097574536439367,
+            "p99_seconds": 0.47170423373725623
+          },
+          "21+": {
+            "n": 202910,
+            "mean_seconds": 0.21050336118767973,
+            "p50_seconds": 0.1758212665681791,
+            "p80_seconds": 0.28053468746980387,
+            "p90_seconds": 0.3661406252781593,
+            "p95_seconds": 0.4666557941274314,
+            "p99_seconds": 0.7293682439944495
+          }
+        },
+        "ttft_by_session_type": {
+          "single": {
+            "n": 1647690,
+            "mean_seconds": 0.08411675158249349,
+            "p50_seconds": 0.06597275707851444,
+            "p80_seconds": 0.08621427641298392,
+            "p90_seconds": 0.0886602743710897,
+            "p95_seconds": 0.11925297347029665,
+            "p99_seconds": 0.3831371589795626
+          },
+          "multi": {
+            "n": 4237330,
+            "mean_seconds": 0.10070378973285633,
+            "p50_seconds": 0.07613671387607128,
+            "p80_seconds": 0.11173327565957127,
+            "p90_seconds": 0.15653072104478993,
+            "p95_seconds": 0.21538304937639227,
+            "p99_seconds": 0.4325179583366834
+          }
+        }
+      }
+    },
+    "fixed_8": {
+      "k": 8,
+      "seeds": [
+        42,
+        1042,
+        2042,
+        3042,
+        4042,
+        5042,
+        6042,
+        7042,
+        8042,
+        9042
+      ],
+      "elapsed_seconds": 343.432471036911,
+      "session": {
+        "length_buckets": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11-20",
+          "21+"
+        ],
+        "turn_buckets": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11-20",
+          "21+"
+        ],
+        "by_length": {
+          "1": {
+            "n_sessions": 1647690,
+            "n_fully_available": 1647690,
+            "availability": 1.0,
+            "seed_availability_min": 1.0,
+            "seed_availability_max": 1.0
+          },
+          "2": {
+            "n_sessions": 315450,
+            "n_fully_available": 315441,
+            "availability": 0.9999714693295293,
+            "seed_availability_min": 0.999936598510065,
+            "seed_availability_max": 1.0
+          },
+          "3": {
+            "n_sessions": 167970,
+            "n_fully_available": 167952,
+            "availability": 0.999892838006787,
+            "seed_availability_min": 0.9998809311186522,
+            "seed_availability_max": 0.999940465559326
+          },
+          "4": {
+            "n_sessions": 104190,
+            "n_fully_available": 104151,
+            "availability": 0.9996256838468183,
+            "seed_availability_min": 0.9995201074959209,
+            "seed_availability_max": 0.9997120644975526
+          },
+          "5": {
+            "n_sessions": 67510,
+            "n_fully_available": 67473,
+            "availability": 0.999451933046956,
+            "seed_availability_min": 0.9991112427788476,
+            "seed_availability_max": 0.9997037475929492
+          },
+          "6": {
+            "n_sessions": 47880,
+            "n_fully_available": 47840,
+            "availability": 0.9991645781119465,
+            "seed_availability_min": 0.9985380116959064,
+            "seed_availability_max": 0.9997911445279867
+          },
+          "7": {
+            "n_sessions": 33320,
+            "n_fully_available": 33297,
+            "availability": 0.9993097238895559,
+            "seed_availability_min": 0.998499399759904,
+            "seed_availability_max": 1.0
+          },
+          "8": {
+            "n_sessions": 24040,
+            "n_fully_available": 24012,
+            "availability": 0.9988352745424293,
+            "seed_availability_min": 0.9979201331114809,
+            "seed_availability_max": 0.9991680532445923
+          },
+          "9": {
+            "n_sessions": 18820,
+            "n_fully_available": 18789,
+            "availability": 0.9983528161530287,
+            "seed_availability_min": 0.9973432518597237,
+            "seed_availability_max": 0.9994686503719448
+          },
+          "10": {
+            "n_sessions": 15780,
+            "n_fully_available": 15741,
+            "availability": 0.9975285171102661,
+            "seed_availability_min": 0.9955640050697085,
+            "seed_availability_max": 0.9987325728770595
+          },
+          "11-20": {
+            "n_sessions": 54010,
+            "n_fully_available": 53758,
+            "availability": 0.9953341973708573,
+            "seed_availability_min": 0.9944454730605443,
+            "seed_availability_max": 0.996111831142381
+          },
+          "21+": {
+            "n_sessions": 17310,
+            "n_fully_available": 17070,
+            "availability": 0.9861351819757366,
+            "seed_availability_min": 0.9832466782206817,
+            "seed_availability_max": 0.9901790872328134
+          }
+        },
+        "single_turn": {
+          "n_sessions": 1647690,
+          "n_fully_available": 1647690,
+          "availability": 1.0
+        },
+        "multi_turn": {
+          "n_sessions": 866280,
+          "n_fully_available": 865524,
+          "availability": 0.9991273029505472
+        },
+        "request_by_turn": {
+          "1": {
+            "n_requests": 2513970,
+            "deps_total": 0,
+            "deps_ok": 0,
+            "availability": null,
+            "seed_availability_min": null,
+            "seed_availability_max": null
+          },
+          "2": {
+            "n_requests": 866280,
+            "deps_total": 3100870,
+            "deps_ok": 3100833,
+            "availability": 0.9999880678648251,
+            "seed_availability_min": 0.9999742007888108,
+            "seed_availability_max": 0.9999967750986014
+          },
+          "3": {
+            "n_requests": 550830,
+            "deps_total": 3390130,
+            "deps_ok": 3389846,
+            "availability": 0.9999162274013091,
+            "seed_availability_min": 0.9998407140729116,
+            "seed_availability_max": 0.9999675528667042
+          },
+          "4": {
+            "n_requests": 382860,
+            "deps_total": 3290330,
+            "deps_ok": 3290069,
+            "availability": 0.9999206766494546,
+            "seed_availability_min": 0.9998997061085059,
+            "seed_availability_max": 0.9999574510763358
+          },
+          "5": {
+            "n_requests": 278670,
+            "deps_total": 3029640,
+            "deps_ok": 3029468,
+            "availability": 0.9999432275781941,
+            "seed_availability_min": 0.9998778732786734,
+            "seed_availability_max": 0.99998349638901
+          },
+          "6": {
+            "n_requests": 211160,
+            "deps_total": 2787460,
+            "deps_ok": 2787113,
+            "availability": 0.9998755139087198,
+            "seed_availability_min": 0.9997632253018878,
+            "seed_availability_max": 0.9999318375869071
+          },
+          "7": {
+            "n_requests": 163280,
+            "deps_total": 2532070,
+            "deps_ok": 2531700,
+            "availability": 0.9998538744979404,
+            "seed_availability_min": 0.9997551410506028,
+            "seed_availability_max": 0.999928911917917
+          },
+          "8": {
+            "n_requests": 129960,
+            "deps_total": 2280270,
+            "deps_ok": 2280223,
+            "availability": 0.999979388405759,
+            "seed_availability_min": 0.9998859784148368,
+            "seed_availability_max": 1.0
+          },
+          "9": {
+            "n_requests": 105920,
+            "deps_total": 2087860,
+            "deps_ok": 2087677,
+            "availability": 0.9999123504449532,
+            "seed_availability_min": 0.9998371538321535,
+            "seed_availability_max": 0.9999712624409682
+          },
+          "10": {
+            "n_requests": 87100,
+            "deps_total": 1888090,
+            "deps_ok": 1887449,
+            "availability": 0.9996605034717625,
+            "seed_availability_min": 0.9995445132382461,
+            "seed_availability_max": 0.999830516553766
+          },
+          "11-20": {
+            "n_requests": 392080,
+            "deps_total": 11768590,
+            "deps_ok": 11765507,
+            "availability": 0.9997380314889039,
+            "seed_availability_min": 0.9996856037979062,
+            "seed_availability_max": 0.9997909690115808
+          },
+          "21+": {
+            "n_requests": 202910,
+            "deps_total": 12164070,
+            "deps_ok": 12161718,
+            "availability": 0.9998066436644971,
+            "seed_availability_min": 0.9996991138656716,
+            "seed_availability_max": 0.9998701092644157
+          }
+        },
+        "ttft_by_turn": {
+          "1": {
+            "n": 2513970,
+            "mean_seconds": 0.08351232437268753,
+            "p50_seconds": 0.06320771590848183,
+            "p80_seconds": 0.08603703018413568,
+            "p90_seconds": 0.09007824420187564,
+            "p95_seconds": 0.13013589192157882,
+            "p99_seconds": 0.42144184149596653
+          },
+          "2": {
+            "n": 866280,
+            "mean_seconds": 0.08113364290492513,
+            "p50_seconds": 0.06927972593806668,
+            "p80_seconds": 0.07801042940037521,
+            "p90_seconds": 0.09747715982939988,
+            "p95_seconds": 0.13308327382194715,
+            "p99_seconds": 0.2841390904004061
+          },
+          "3": {
+            "n": 550830,
+            "mean_seconds": 0.08648954138100698,
+            "p50_seconds": 0.07382741839955664,
+            "p80_seconds": 0.08543460527069419,
+            "p90_seconds": 0.10706904645779744,
+            "p95_seconds": 0.14496429018555204,
+            "p99_seconds": 0.30593506978261015
+          },
+          "4": {
+            "n": 382860,
+            "mean_seconds": 0.09189368371141994,
+            "p50_seconds": 0.07848655309984302,
+            "p80_seconds": 0.09308166561860597,
+            "p90_seconds": 0.11816996714982753,
+            "p95_seconds": 0.15757870264877447,
+            "p99_seconds": 0.32869560821315014
+          },
+          "5": {
+            "n": 278670,
+            "mean_seconds": 0.09670927158202286,
+            "p50_seconds": 0.08305950580412771,
+            "p80_seconds": 0.1004298484958982,
+            "p90_seconds": 0.12886014360315656,
+            "p95_seconds": 0.16940941079143246,
+            "p99_seconds": 0.33065041123196826
+          },
+          "6": {
+            "n": 211160,
+            "mean_seconds": 0.10252831983620994,
+            "p50_seconds": 0.08796678522480163,
+            "p80_seconds": 0.10853774903881541,
+            "p90_seconds": 0.13963204434492743,
+            "p95_seconds": 0.18153878414006747,
+            "p99_seconds": 0.34267534737514366
+          },
+          "7": {
+            "n": 163280,
+            "mean_seconds": 0.10821071667265031,
+            "p50_seconds": 0.0924435791947523,
+            "p80_seconds": 0.11691396004342744,
+            "p90_seconds": 0.15096561398824015,
+            "p95_seconds": 0.19347987319830912,
+            "p99_seconds": 0.3674588278186536
+          },
+          "8": {
+            "n": 129960,
+            "mean_seconds": 0.11228504042037357,
+            "p50_seconds": 0.09680893092590656,
+            "p80_seconds": 0.1241407239435909,
+            "p90_seconds": 0.15875124480662411,
+            "p95_seconds": 0.2025243131064145,
+            "p99_seconds": 0.3846139277670636
+          },
+          "9": {
+            "n": 105920,
+            "mean_seconds": 0.11752346799514606,
+            "p50_seconds": 0.10115411691575354,
+            "p80_seconds": 0.1323396887193547,
+            "p90_seconds": 0.16831069643721588,
+            "p95_seconds": 0.21216544663254625,
+            "p99_seconds": 0.40525685139582945
+          },
+          "10": {
+            "n": 87100,
+            "mean_seconds": 0.12180052293451718,
+            "p50_seconds": 0.10552456314839526,
+            "p80_seconds": 0.14022979928616658,
+            "p90_seconds": 0.17646911746572258,
+            "p95_seconds": 0.21717461608296929,
+            "p99_seconds": 0.41819159134109535
+          },
+          "11-20": {
+            "n": 392080,
+            "mean_seconds": 0.14181903160275036,
+            "p50_seconds": 0.12193777620438521,
+            "p80_seconds": 0.17276244242901437,
+            "p90_seconds": 0.21656913443862238,
+            "p95_seconds": 0.2708354342338129,
+            "p99_seconds": 0.47140578079592177
+          },
+          "21+": {
+            "n": 202910,
+            "mean_seconds": 0.21041530124034147,
+            "p50_seconds": 0.17578072282092197,
+            "p80_seconds": 0.28041411758125834,
+            "p90_seconds": 0.3658971505299741,
+            "p95_seconds": 0.46595190371352585,
+            "p99_seconds": 0.7283807596143869
+          }
+        },
+        "ttft_by_session_type": {
+          "single": {
+            "n": 1647690,
+            "mean_seconds": 0.08411675158249349,
+            "p50_seconds": 0.06597275707851444,
+            "p80_seconds": 0.08621427641298392,
+            "p90_seconds": 0.0886602743710897,
+            "p95_seconds": 0.11925297347029665,
+            "p99_seconds": 0.3831371589795626
+          },
+          "multi": {
+            "n": 4237330,
+            "mean_seconds": 0.1006942574808722,
+            "p50_seconds": 0.07613671387607128,
+            "p80_seconds": 0.11173327565957127,
+            "p90_seconds": 0.15650630986056535,
+            "p95_seconds": 0.2153223398878279,
+            "p99_seconds": 0.4323959024155606
+          }
+        }
+      }
+    },
+    "fixed_9": {
+      "k": 9,
+      "seeds": [
+        42,
+        1042,
+        2042,
+        3042,
+        4042,
+        5042,
+        6042,
+        7042,
+        8042,
+        9042
+      ],
+      "elapsed_seconds": 380.57846879959106,
+      "session": {
+        "length_buckets": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11-20",
+          "21+"
+        ],
+        "turn_buckets": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11-20",
+          "21+"
+        ],
+        "by_length": {
+          "1": {
+            "n_sessions": 1647690,
+            "n_fully_available": 1647690,
+            "availability": 1.0,
+            "seed_availability_min": 1.0,
+            "seed_availability_max": 1.0
+          },
+          "2": {
+            "n_sessions": 315450,
+            "n_fully_available": 315442,
+            "availability": 0.999974639404026,
+            "seed_availability_min": 0.9999682992550325,
+            "seed_availability_max": 1.0
+          },
+          "3": {
+            "n_sessions": 167970,
+            "n_fully_available": 167953,
+            "availability": 0.9998987914508544,
+            "seed_availability_min": 0.9998213966779782,
+            "seed_availability_max": 0.999940465559326
+          },
+          "4": {
+            "n_sessions": 104190,
+            "n_fully_available": 104156,
+            "availability": 0.9996736730972262,
+            "seed_availability_min": 0.9996160859967367,
+            "seed_availability_max": 0.9998080429983683
+          },
+          "5": {
+            "n_sessions": 67510,
+            "n_fully_available": 67475,
+            "availability": 0.999481558287661,
+            "seed_availability_min": 0.999259368982373,
+            "seed_availability_max": 0.9998518737964746
+          },
+          "6": {
+            "n_sessions": 47880,
+            "n_fully_available": 47846,
+            "availability": 0.9992898913951546,
+            "seed_availability_min": 0.9987468671679198,
+            "seed_availability_max": 0.9995822890559732
+          },
+          "7": {
+            "n_sessions": 33320,
+            "n_fully_available": 33307,
+            "availability": 0.999609843937575,
+            "seed_availability_min": 0.9990996398559424,
+            "seed_availability_max": 1.0
+          },
+          "8": {
+            "n_sessions": 24040,
+            "n_fully_available": 24018,
+            "availability": 0.9990848585690516,
+            "seed_availability_min": 0.9987520798668885,
+            "seed_availability_max": 0.9995840266222962
+          },
+          "9": {
+            "n_sessions": 18820,
+            "n_fully_available": 18793,
+            "availability": 0.9985653560042508,
+            "seed_availability_min": 0.9973432518597237,
+            "seed_availability_max": 0.9994686503719448
+          },
+          "10": {
+            "n_sessions": 15780,
+            "n_fully_available": 15744,
+            "availability": 0.9977186311787072,
+            "seed_availability_min": 0.9961977186311787,
+            "seed_availability_max": 0.9987325728770595
+          },
+          "11-20": {
+            "n_sessions": 54010,
+            "n_fully_available": 53781,
+            "availability": 0.9957600444362155,
+            "seed_availability_min": 0.9948157748565081,
+            "seed_availability_max": 0.9970375856322903
+          },
+          "21+": {
+            "n_sessions": 17310,
+            "n_fully_available": 17097,
+            "availability": 0.9876949740034662,
+            "seed_availability_min": 0.9849797804737146,
+            "seed_availability_max": 0.9913344887348353
+          }
+        },
+        "single_turn": {
+          "n_sessions": 1647690,
+          "n_fully_available": 1647690,
+          "availability": 1.0
+        },
+        "multi_turn": {
+          "n_sessions": 866280,
+          "n_fully_available": 865612,
+          "availability": 0.9992288867340814
+        },
+        "request_by_turn": {
+          "1": {
+            "n_requests": 2513970,
+            "deps_total": 0,
+            "deps_ok": 0,
+            "availability": null,
+            "seed_availability_min": null,
+            "seed_availability_max": null
+          },
+          "2": {
+            "n_requests": 866280,
+            "deps_total": 3100870,
+            "deps_ok": 3100844,
+            "availability": 0.9999916152563635,
+            "seed_availability_min": 0.9999838754930068,
+            "seed_availability_max": 0.9999967750986014
+          },
+          "3": {
+            "n_requests": 550830,
+            "deps_total": 3390130,
+            "deps_ok": 3389889,
+            "availability": 0.9999289112806884,
+            "seed_availability_min": 0.9998466135516927,
+            "seed_availability_max": 0.9999764020848758
+          },
+          "4": {
+            "n_requests": 382860,
+            "deps_total": 3290330,
+            "deps_ok": 3290088,
+            "availability": 0.9999264511462376,
+            "seed_availability_min": 0.9998966668996727,
+            "seed_availability_max": 0.999960490285169
+          },
+          "5": {
+            "n_requests": 278670,
+            "deps_total": 3029640,
+            "deps_ok": 3029501,
+            "availability": 0.9999541199614476,
+            "seed_availability_min": 0.9999075797784556,
+            "seed_availability_max": 0.999990097833406
+          },
+          "6": {
+            "n_requests": 211160,
+            "deps_total": 2787460,
+            "deps_ok": 2787190,
+            "availability": 0.9999031376234996,
+            "seed_availability_min": 0.9997811627790174,
+            "seed_availability_max": 0.999935425082333
+          },
+          "7": {
+            "n_requests": 163280,
+            "deps_total": 2532070,
+            "deps_ok": 2531743,
+            "availability": 0.9998708566508825,
+            "seed_availability_min": 0.9998064824432183,
+            "seed_availability_max": 0.999936810593704
+          },
+          "8": {
+            "n_requests": 129960,
+            "deps_total": 2280270,
+            "deps_ok": 2280226,
+            "availability": 0.999980704039434,
+            "seed_availability_min": 0.9998947493060032,
+            "seed_availability_max": 1.0
+          },
+          "9": {
+            "n_requests": 105920,
+            "deps_total": 2087860,
+            "deps_ok": 2087699,
+            "availability": 0.9999228875499315,
+            "seed_availability_min": 0.9998467330184974,
+            "seed_availability_max": 0.9999712624409682
+          },
+          "10": {
+            "n_requests": 87100,
+            "deps_total": 1888090,
+            "deps_ok": 1887459,
+            "availability": 0.9996657998294572,
+            "seed_availability_min": 0.9995021423766876,
+            "seed_availability_max": 0.9998517019845452
+          },
+          "11-20": {
+            "n_requests": 392080,
+            "deps_total": 11768590,
+            "deps_ok": 11765844,
+            "availability": 0.9997666670348785,
+            "seed_availability_min": 0.9997144942597201,
+            "seed_availability_max": 0.9998207091928599
+          },
+          "21+": {
+            "n_requests": 202910,
+            "deps_total": 12164070,
+            "deps_ok": 12162048,
+            "availability": 0.9998337727421825,
+            "seed_availability_min": 0.9997484394614632,
+            "seed_availability_max": 0.9998923057825218
+          }
+        },
+        "ttft_by_turn": {
+          "1": {
+            "n": 2513970,
+            "mean_seconds": 0.08351232437268753,
+            "p50_seconds": 0.06320771590848183,
+            "p80_seconds": 0.08603703018413568,
+            "p90_seconds": 0.09007824420187564,
+            "p95_seconds": 0.13013589192157882,
+            "p99_seconds": 0.42144184149596653
+          },
+          "2": {
+            "n": 866280,
+            "mean_seconds": 0.08113356480417895,
+            "p50_seconds": 0.06927972593806668,
+            "p80_seconds": 0.07801042940037521,
+            "p90_seconds": 0.09747715982939988,
+            "p95_seconds": 0.13308327382194715,
+            "p99_seconds": 0.2841390904004061
+          },
+          "3": {
+            "n": 550830,
+            "mean_seconds": 0.08648790777422889,
+            "p50_seconds": 0.07382741839955664,
+            "p80_seconds": 0.08543460527069419,
+            "p90_seconds": 0.10706904645779744,
+            "p95_seconds": 0.14496429018555204,
+            "p99_seconds": 0.30593506978261015
+          },
+          "4": {
+            "n": 382860,
+            "mean_seconds": 0.09189290616531069,
+            "p50_seconds": 0.07848655309984302,
+            "p80_seconds": 0.09308145335396344,
+            "p90_seconds": 0.11816996714982753,
+            "p95_seconds": 0.15757870264877447,
+            "p99_seconds": 0.32869560821315014
+          },
+          "5": {
+            "n": 278670,
+            "mean_seconds": 0.09670817904599523,
+            "p50_seconds": 0.08305950580412771,
+            "p80_seconds": 0.1004298484958982,
+            "p90_seconds": 0.12886014360315656,
+            "p95_seconds": 0.16940941079143246,
+            "p99_seconds": 0.33065041123196826
+          },
+          "6": {
+            "n": 211160,
+            "mean_seconds": 0.10252200782089554,
+            "p50_seconds": 0.08796678522480163,
+            "p80_seconds": 0.10853774903881541,
+            "p90_seconds": 0.13963204434492743,
+            "p95_seconds": 0.18152817060780746,
+            "p99_seconds": 0.3418698046228735
+          },
+          "7": {
+            "n": 163280,
+            "mean_seconds": 0.10820329958330774,
+            "p50_seconds": 0.0924435791947523,
+            "p80_seconds": 0.11688360529914525,
+            "p90_seconds": 0.1509503304837778,
+            "p95_seconds": 0.19340284007851966,
+            "p99_seconds": 0.3672225702754157
+          },
+          "8": {
+            "n": 129960,
+            "mean_seconds": 0.11228030296468654,
+            "p50_seconds": 0.09680893092590656,
+            "p80_seconds": 0.12412034593764107,
+            "p90_seconds": 0.1587491645531005,
+            "p95_seconds": 0.2025243131064145,
+            "p99_seconds": 0.38396518535352325
+          },
+          "9": {
+            "n": 105920,
+            "mean_seconds": 0.11751925220063063,
+            "p50_seconds": 0.10115411691575354,
+            "p80_seconds": 0.1323396887193547,
+            "p90_seconds": 0.16823313264081488,
+            "p95_seconds": 0.21216544663254625,
+            "p99_seconds": 0.40525685139582945
+          },
+          "10": {
+            "n": 87100,
+            "mean_seconds": 0.12179702744640211,
+            "p50_seconds": 0.10552456314839526,
+            "p80_seconds": 0.14022979928616658,
+            "p90_seconds": 0.17646911746572258,
+            "p95_seconds": 0.21717461608296929,
+            "p99_seconds": 0.41818924574776595
+          },
+          "11-20": {
+            "n": 392080,
+            "mean_seconds": 0.14178665944741878,
+            "p50_seconds": 0.12193268170289775,
+            "p80_seconds": 0.17270173294045,
+            "p90_seconds": 0.21652230747786594,
+            "p95_seconds": 0.2707388509701938,
+            "p99_seconds": 0.4709958856157909
+          },
+          "21+": {
+            "n": 202910,
+            "mean_seconds": 0.2102671564671405,
+            "p50_seconds": 0.1757605570796147,
+            "p80_seconds": 0.2803978151764984,
+            "p90_seconds": 0.3657910150573077,
+            "p95_seconds": 0.465892605829854,
+            "p99_seconds": 0.7263754361099792
+          }
+        },
+        "ttft_by_session_type": {
+          "single": {
+            "n": 1647690,
+            "mean_seconds": 0.08411675158249349,
+            "p50_seconds": 0.06597275707851444,
+            "p80_seconds": 0.08621427641298392,
+            "p90_seconds": 0.0886602743710897,
+            "p95_seconds": 0.11925297347029665,
+            "p99_seconds": 0.3831371589795626
+          },
+          "multi": {
+            "n": 4237330,
+            "mean_seconds": 0.10068287466271561,
+            "p50_seconds": 0.07613671387607128,
+            "p80_seconds": 0.1117281811580838,
+            "p90_seconds": 0.15649612085759046,
+            "p95_seconds": 0.2152919851435457,
+            "p99_seconds": 0.43224285510629434
+          }
+        }
+      }
+    },
+    "fixed_10": {
+      "k": 10,
+      "seeds": [
+        42,
+        1042,
+        2042,
+        3042,
+        4042,
+        5042,
+        6042,
+        7042,
+        8042,
+        9042
+      ],
+      "elapsed_seconds": 410.17222785949707,
+      "session": {
+        "length_buckets": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11-20",
+          "21+"
+        ],
+        "turn_buckets": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11-20",
+          "21+"
+        ],
+        "by_length": {
+          "1": {
+            "n_sessions": 1647690,
+            "n_fully_available": 1647690,
+            "availability": 1.0,
+            "seed_availability_min": 1.0,
+            "seed_availability_max": 1.0
+          },
+          "2": {
+            "n_sessions": 315450,
+            "n_fully_available": 315442,
+            "availability": 0.999974639404026,
+            "seed_availability_min": 0.999936598510065,
+            "seed_availability_max": 1.0
+          },
+          "3": {
+            "n_sessions": 167970,
+            "n_fully_available": 167953,
+            "availability": 0.9998987914508544,
+            "seed_availability_min": 0.9998213966779782,
+            "seed_availability_max": 0.999940465559326
+          },
+          "4": {
+            "n_sessions": 104190,
+            "n_fully_available": 104157,
+            "availability": 0.9996832709473078,
+            "seed_availability_min": 0.9995201074959209,
+            "seed_availability_max": 0.9998080429983683
+          },
+          "5": {
+            "n_sessions": 67510,
+            "n_fully_available": 67482,
+            "availability": 0.9995852466301288,
+            "seed_availability_min": 0.9994074951858983,
+            "seed_availability_max": 0.9998518737964746
+          },
+          "6": {
+            "n_sessions": 47880,
+            "n_fully_available": 47854,
+            "availability": 0.9994569757727653,
+            "seed_availability_min": 0.9989557226399332,
+            "seed_availability_max": 0.9997911445279867
+          },
+          "7": {
+            "n_sessions": 33320,
+            "n_fully_available": 33307,
+            "availability": 0.999609843937575,
+            "seed_availability_min": 0.9990996398559424,
+            "seed_availability_max": 1.0
+          },
+          "8": {
+            "n_sessions": 24040,
+            "n_fully_available": 24023,
+            "availability": 0.9992928452579035,
+            "seed_availability_min": 0.9987520798668885,
+            "seed_availability_max": 0.9995840266222962
+          },
+          "9": {
+            "n_sessions": 18820,
+            "n_fully_available": 18796,
+            "availability": 0.9987247608926674,
+            "seed_availability_min": 0.997874601487779,
+            "seed_availability_max": 0.9994686503719448
+          },
+          "10": {
+            "n_sessions": 15780,
+            "n_fully_available": 15747,
+            "availability": 0.9979087452471483,
+            "seed_availability_min": 0.9961977186311787,
+            "seed_availability_max": 0.9993662864385298
+          },
+          "11-20": {
+            "n_sessions": 54010,
+            "n_fully_available": 53809,
+            "availability": 0.9962784669505647,
+            "seed_availability_min": 0.9955563784484355,
+            "seed_availability_max": 0.9975930383262359
+          },
+          "21+": {
+            "n_sessions": 17310,
+            "n_fully_available": 17128,
+            "availability": 0.9894858463316002,
+            "seed_availability_min": 0.9878682842287695,
+            "seed_availability_max": 0.9913344887348353
+          }
+        },
+        "single_turn": {
+          "n_sessions": 1647690,
+          "n_fully_available": 1647690,
+          "availability": 1.0
+        },
+        "multi_turn": {
+          "n_sessions": 866280,
+          "n_fully_available": 865698,
+          "availability": 0.9993281617952625
+        },
+        "request_by_turn": {
+          "1": {
+            "n_requests": 2513970,
+            "deps_total": 0,
+            "deps_ok": 0,
+            "availability": null,
+            "seed_availability_min": null,
+            "seed_availability_max": null
+          },
+          "2": {
+            "n_requests": 866280,
+            "deps_total": 3100870,
+            "deps_ok": 3100846,
+            "availability": 0.9999922602366432,
+            "seed_availability_min": 0.9999871003944054,
+            "seed_availability_max": 1.0
+          },
+          "3": {
+            "n_requests": 550830,
+            "deps_total": 3390130,
+            "deps_ok": 3389902,
+            "availability": 0.9999327459418961,
+            "seed_availability_min": 0.9998584125092548,
+            "seed_availability_max": 0.9999734523454853
+          },
+          "4": {
+            "n_requests": 382860,
+            "deps_total": 3290330,
+            "deps_ok": 3290100,
+            "availability": 0.9999300981968374,
+            "seed_availability_min": 0.9998997061085059,
+            "seed_availability_max": 0.9999635294940021
+          },
+          "5": {
+            "n_requests": 278670,
+            "deps_total": 3029640,
+            "deps_ok": 3029514,
+            "availability": 0.999958410900305,
+            "seed_availability_min": 0.9999009783340594,
+            "seed_availability_max": 0.999996699277802
+          },
+          "6": {
+            "n_requests": 211160,
+            "deps_total": 2787460,
+            "deps_ok": 2787256,
+            "availability": 0.9999268150933107,
+            "seed_availability_min": 0.9998959626326477,
+            "seed_availability_max": 0.9999677125411666
+          },
+          "7": {
+            "n_requests": 163280,
+            "deps_total": 2532070,
+            "deps_ok": 2531766,
+            "availability": 0.9998799401280375,
+            "seed_availability_min": 0.9998183304568989,
+            "seed_availability_max": 0.9999328612558105
+          },
+          "8": {
+            "n_requests": 129960,
+            "deps_total": 2280270,
+            "deps_ok": 2280240,
+            "availability": 0.9999868436632504,
+            "seed_availability_min": 0.9999342183162521,
+            "seed_availability_max": 1.0
+          },
+          "9": {
+            "n_requests": 105920,
+            "deps_total": 2087860,
+            "deps_ok": 2087720,
+            "availability": 0.9999329456955927,
+            "seed_availability_min": 0.9998515226116693,
+            "seed_availability_max": 0.9999808416273122
+          },
+          "10": {
+            "n_requests": 87100,
+            "deps_total": 1888090,
+            "deps_ok": 1887469,
+            "availability": 0.9996710961871521,
+            "seed_availability_min": 0.9994650678728239,
+            "seed_availability_max": 0.999915258276883
+          },
+          "11-20": {
+            "n_requests": 392080,
+            "deps_total": 11768590,
+            "deps_ok": 11766055,
+            "availability": 0.9997845961155924,
+            "seed_availability_min": 0.9997535813551156,
+            "seed_availability_max": 0.9998360041432321
+          },
+          "21+": {
+            "n_requests": 202910,
+            "deps_total": 12164070,
+            "deps_ok": 12162329,
+            "availability": 0.9998568735628782,
+            "seed_availability_min": 0.9998010534303075,
+            "seed_availability_max": 0.9999095697410488
+          }
+        },
+        "ttft_by_turn": {
+          "1": {
+            "n": 2513970,
+            "mean_seconds": 0.08351232437268753,
+            "p50_seconds": 0.06320771590848183,
+            "p80_seconds": 0.08603703018413568,
+            "p90_seconds": 0.09007824420187564,
+            "p95_seconds": 0.13013589192157882,
+            "p99_seconds": 0.42144184149596653
+          },
+          "2": {
+            "n": 866280,
+            "mean_seconds": 0.08113354137395509,
+            "p50_seconds": 0.06927972593806668,
+            "p80_seconds": 0.07801042940037521,
+            "p90_seconds": 0.09747715982939988,
+            "p95_seconds": 0.13308327382194715,
+            "p99_seconds": 0.2841390904004061
+          },
+          "3": {
+            "n": 550830,
+            "mean_seconds": 0.08648699885015687,
+            "p50_seconds": 0.07382741839955664,
+            "p80_seconds": 0.08542441626771928,
+            "p90_seconds": 0.10706904645779744,
+            "p95_seconds": 0.14496429018555204,
+            "p99_seconds": 0.30593506978261015
+          },
+          "4": {
+            "n": 382860,
+            "mean_seconds": 0.09189255273526103,
+            "p50_seconds": 0.07848655309984302,
+            "p80_seconds": 0.09308145335396344,
+            "p90_seconds": 0.11816996714982753,
+            "p95_seconds": 0.15757870264877447,
+            "p99_seconds": 0.32869560821315014
+          },
+          "5": {
+            "n": 278670,
+            "mean_seconds": 0.09670550840237209,
+            "p50_seconds": 0.08305950580412771,
+            "p80_seconds": 0.1004298484958982,
+            "p90_seconds": 0.12886014360315656,
+            "p95_seconds": 0.16940941079143246,
+            "p99_seconds": 0.33065041123196826
+          },
+          "6": {
+            "n": 211160,
+            "mean_seconds": 0.10251393356780306,
+            "p50_seconds": 0.08796678522480163,
+            "p80_seconds": 0.10853774903881541,
+            "p90_seconds": 0.13959171286231287,
+            "p95_seconds": 0.18152817060780746,
+            "p99_seconds": 0.34131002067637256
+          },
+          "7": {
+            "n": 163280,
+            "mean_seconds": 0.10820180787818855,
+            "p50_seconds": 0.0924435791947523,
+            "p80_seconds": 0.11688360529914525,
+            "p90_seconds": 0.15095185883422413,
+            "p95_seconds": 0.1933987857037949,
+            "p99_seconds": 0.3672225702754157
+          },
+          "8": {
+            "n": 129960,
+            "mean_seconds": 0.11227884528601359,
+            "p50_seconds": 0.09680893092590656,
+            "p80_seconds": 0.12412034593764107,
+            "p90_seconds": 0.1587491645531005,
+            "p95_seconds": 0.2025243131064145,
+            "p99_seconds": 0.38396518535352325
+          },
+          "9": {
+            "n": 105920,
+            "mean_seconds": 0.11751324788722985,
+            "p50_seconds": 0.10115411691575354,
+            "p80_seconds": 0.13233951890764067,
+            "p90_seconds": 0.16822451444121422,
+            "p95_seconds": 0.21216544663254625,
+            "p99_seconds": 0.40525685139582945
+          },
+          "10": {
+            "n": 87100,
+            "mean_seconds": 0.12178421065664684,
+            "p50_seconds": 0.10552456314839526,
+            "p80_seconds": 0.14022979928616658,
+            "p90_seconds": 0.17646911746572258,
+            "p95_seconds": 0.21717461608296929,
+            "p99_seconds": 0.41818924574776595
+          },
+          "11-20": {
+            "n": 392080,
+            "mean_seconds": 0.1417652620739587,
+            "p50_seconds": 0.1219275872014103,
+            "p80_seconds": 0.17266118919319287,
+            "p90_seconds": 0.2163909117624048,
+            "p95_seconds": 0.27072017108138424,
+            "p99_seconds": 0.4709958856157909
+          },
+          "21+": {
+            "n": 202910,
+            "mean_seconds": 0.21013575008604998,
+            "p50_seconds": 0.1757503680766398,
+            "p80_seconds": 0.2803118454451393,
+            "p90_seconds": 0.3655734373458449,
+            "p95_seconds": 0.4657341137374205,
+            "p99_seconds": 0.7259704231666934
+          }
+        },
+        "ttft_by_session_type": {
+          "single": {
+            "n": 1647690,
+            "mean_seconds": 0.08411675158249349,
+            "p50_seconds": 0.06597275707851444,
+            "p80_seconds": 0.08621427641298392,
+            "p90_seconds": 0.0886602743710897,
+            "p95_seconds": 0.11925297347029665,
+            "p99_seconds": 0.3831371589795626
+          },
+          "multi": {
+            "n": 4237330,
+            "mean_seconds": 0.10067335358757643,
+            "p50_seconds": 0.07613671387607128,
+            "p80_seconds": 0.1117281811580838,
+            "p90_seconds": 0.156491026356103,
+            "p95_seconds": 0.21526141813462096,
+            "p99_seconds": 0.43206751940929544
+          }
+        }
+      }
+    }
+  }
+}

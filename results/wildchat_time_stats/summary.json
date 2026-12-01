@@ -1,0 +1,101 @@
+{
+  "source": "/home/admin/cxl/ARRP-1/trace/WildChat-1M/wildchat_request_events.jsonl",
+  "timezone_note": "request_time 原始时间戳为 UTC；UTC+8 为北京时间口径",
+  "requests_total": 1960074,
+  "first_request_utc": "2023-04-09T00:01:45+00:00",
+  "last_request_utc": "2024-04-29T23:59:51+00:00",
+  "span_days_inclusive": 387,
+  "span_hours": 9287.97,
+  "daily": {
+    "days": 387,
+    "active_days": 384,
+    "zero_request_days": [
+      "2023-10-13",
+      "2024-01-18",
+      "2024-01-19"
+    ],
+    "mean_all_days": 5064.79,
+    "mean_active_days": 5104.36,
+    "median_all_days": 4413,
+    "std_all_days": 2428.22,
+    "min_active_day": 186,
+    "min_active_date": "2023-06-26",
+    "max_day": 12007,
+    "max_date": "2023-06-19",
+    "top5": [
+      {
+        "date": "2023-06-19",
+        "requests": 12007
+      },
+      {
+        "date": "2023-06-13",
+        "requests": 11905
+      },
+      {
+        "date": "2023-06-15",
+        "requests": 11806
+      },
+      {
+        "date": "2023-05-10",
+        "requests": 11317
+      },
+      {
+        "date": "2023-06-12",
+        "requests": 11114
+      }
+    ],
+    "quantiles": {
+      "p1": 281.5,
+      "p5": 1922.7,
+      "p10": 2620.2,
+      "p25": 3404.0,
+      "p50": 4413.0,
+      "p75": 6264.0,
+      "p90": 8778.6,
+      "p95": 9850.5,
+      "p99": 11142.4
+    },
+    "buckets": {
+      "0": 3,
+      "1-2000": 20,
+      "2001-4000": 130,
+      "4001-6000": 128,
+      "6001-8000": 44,
+      "8001-10000": 47,
+      ">10000": 15
+    }
+  },
+  "hourly_utc": {
+    "peak_hour": 8,
+    "peak_requests": 101364,
+    "peak_share_pct": 5.171,
+    "low_hour": 23,
+    "low_requests": 59235,
+    "low_share_pct": 3.022
+  },
+  "hourly_utc8": {
+    "peak_hour": 16,
+    "peak_requests": 101364,
+    "peak_share_pct": 5.171,
+    "low_hour": 7,
+    "low_requests": 59235,
+    "low_share_pct": 3.022
+  },
+  "collection_gaps_over_12h": [
+    {
+      "after_utc": "2023-06-25T05:24:19+00:00",
+      "before_utc": "2023-06-26T22:57:01+00:00",
+      "gap_hours": 41.55
+    },
+    {
+      "after_utc": "2023-10-12T19:31:10+00:00",
+      "before_utc": "2023-10-14T18:40:53+00:00",
+      "gap_hours": 47.16
+    },
+    {
+      "after_utc": "2024-01-17T14:12:19+00:00",
+      "before_utc": "2024-01-20T09:11:46+00:00",
+      "gap_hours": 66.99
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# 大型数据与运行产物（体积大，不纳入 Git）
+trace_ds/
+L2_storage/
+logs/
+results/v1-20261120/
+results/predictors/
+results/wildchat_turn_gaps/
+
+# 本地环境
+.env

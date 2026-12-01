@@ -1,0 +1,647 @@
+{
+  "mode": "session_placement_mc",
+  "note": "冻结 seed=42 的贪心放置结构，独立合成故障调度 MC 评估",
+  "outcomes": {
+    "fixed_1": {
+      "k": 1,
+      "placement_seed": 42,
+      "mc_schedules": 64,
+      "mc_seed": 913000,
+      "by_length": {
+        "1": {
+          "n_sessions": 164769,
+          "availability": 1.0
+        },
+        "2": {
+          "n_sessions": 31545,
+          "availability": 0.9946940878110636
+        },
+        "3": {
+          "n_sessions": 16797,
+          "availability": 0.9852782490920998
+        },
+        "4": {
+          "n_sessions": 10419,
+          "availability": 0.9754864910260101
+        },
+        "5": {
+          "n_sessions": 6751,
+          "availability": 0.9602327432972892
+        },
+        "6": {
+          "n_sessions": 4788,
+          "availability": 0.9462066624895572
+        },
+        "7": {
+          "n_sessions": 3332,
+          "availability": 0.9295046143457383
+        },
+        "8": {
+          "n_sessions": 2404,
+          "availability": 0.9153104201331115
+        },
+        "9": {
+          "n_sessions": 1882,
+          "availability": 0.9035517401700319
+        },
+        "10": {
+          "n_sessions": 1578,
+          "availability": 0.8872682984790875
+        },
+        "11-20": {
+          "n_sessions": 5401,
+          "availability": 0.8224981484910202
+        },
+        "21+": {
+          "n_sessions": 1731,
+          "availability": 0.6680116262276141
+        }
+      },
+      "single_turn": {
+        "n_sessions": 164769,
+        "availability": 1.0
+      },
+      "multi_turn": {
+        "n_sessions": 86628,
+        "availability": 0.9592817131874221
+      }
+    },
+    "fixed_2": {
+      "k": 2,
+      "placement_seed": 42,
+      "mc_schedules": 64,
+      "mc_seed": 913000,
+      "by_length": {
+        "1": {
+          "n_sessions": 164769,
+          "availability": 1.0
+        },
+        "2": {
+          "n_sessions": 31545,
+          "availability": 0.9994878348391187
+        },
+        "3": {
+          "n_sessions": 16797,
+          "availability": 0.9983572215276537
+        },
+        "4": {
+          "n_sessions": 10419,
+          "availability": 0.9971401406085036
+        },
+        "5": {
+          "n_sessions": 6751,
+          "availability": 0.994600336987113
+        },
+        "6": {
+          "n_sessions": 4788,
+          "availability": 0.9916229375522139
+        },
+        "7": {
+          "n_sessions": 3332,
+          "availability": 0.9906493847539015
+        },
+        "8": {
+          "n_sessions": 2404,
+          "availability": 0.9867213498336106
+        },
+        "9": {
+          "n_sessions": 1882,
+          "availability": 0.9843251859723698
+        },
+        "10": {
+          "n_sessions": 1578,
+          "availability": 0.9809885931558935
+        },
+        "11-20": {
+          "n_sessions": 5401,
+          "availability": 0.9623767589335308
+        },
+        "21+": {
+          "n_sessions": 1731,
+          "availability": 0.8991099797804737
+        }
+      },
+      "single_turn": {
+        "n_sessions": 164769,
+        "availability": 1.0
+      },
+      "multi_turn": {
+        "n_sessions": 86628,
+        "availability": 0.9924905198088377
+      }
+    },
+    "fixed_3": {
+      "k": 3,
+      "placement_seed": 42,
+      "mc_schedules": 64,
+      "mc_seed": 913000,
+      "by_length": {
+        "1": {
+          "n_sessions": 164769,
+          "availability": 1.0
+        },
+        "2": {
+          "n_sessions": 31545,
+          "availability": 0.9997835433507687
+        },
+        "3": {
+          "n_sessions": 16797,
+          "availability": 0.9992241918199678
+        },
+        "4": {
+          "n_sessions": 10419,
+          "availability": 0.998428352049141
+        },
+        "5": {
+          "n_sessions": 6751,
+          "availability": 0.9974193637979558
+        },
+        "6": {
+          "n_sessions": 4788,
+          "availability": 0.9957772034252298
+        },
+        "7": {
+          "n_sessions": 3332,
+          "availability": 0.9953809648859544
+        },
+        "8": {
+          "n_sessions": 2404,
+          "availability": 0.9937474001663894
+        },
+        "9": {
+          "n_sessions": 1882,
+          "availability": 0.9916976620616366
+        },
+        "10": {
+          "n_sessions": 1578,
+          "availability": 0.9889694233206591
+        },
+        "11-20": {
+          "n_sessions": 5401,
+          "availability": 0.9796391871875578
+        },
+        "21+": {
+          "n_sessions": 1731,
+          "availability": 0.9417785961871751
+        }
+      },
+      "single_turn": {
+        "n_sessions": 164769,
+        "availability": 1.0
+      },
+      "multi_turn": {
+        "n_sessions": 86628,
+        "availability": 0.9959819212610241
+      }
+    },
+    "fixed_4": {
+      "k": 4,
+      "placement_seed": 42,
+      "mc_schedules": 64,
+      "mc_seed": 913000,
+      "by_length": {
+        "1": {
+          "n_sessions": 164769,
+          "availability": 1.0
+        },
+        "2": {
+          "n_sessions": 31545,
+          "availability": 0.9999024211443969
+        },
+        "3": {
+          "n_sessions": 16797,
+          "availability": 0.9995609335000297
+        },
+        "4": {
+          "n_sessions": 10419,
+          "availability": 0.9991091995393032
+        },
+        "5": {
+          "n_sessions": 6751,
+          "availability": 0.9984562472226337
+        },
+        "6": {
+          "n_sessions": 4788,
+          "availability": 0.9975296313700919
+        },
+        "7": {
+          "n_sessions": 3332,
+          "availability": 0.9975240096038416
+        },
+        "8": {
+          "n_sessions": 2404,
+          "availability": 0.9966527142262895
+        },
+        "9": {
+          "n_sessions": 1882,
+          "availability": 0.99538390010627
+        },
+        "10": {
+          "n_sessions": 1578,
+          "availability": 0.9936529626108999
+        },
+        "11-20": {
+          "n_sessions": 5401,
+          "availability": 0.9876701073875208
+        },
+        "21+": {
+          "n_sessions": 1731,
+          "availability": 0.9627653812824957
+        }
+      },
+      "single_turn": {
+        "n_sessions": 164769,
+        "availability": 1.0
+      },
+      "multi_turn": {
+        "n_sessions": 86628,
+        "availability": 0.9975985680149605
+      }
+    },
+    "fixed_5": {
+      "k": 5,
+      "placement_seed": 42,
+      "mc_schedules": 64,
+      "mc_seed": 913000,
+      "by_length": {
+        "1": {
+          "n_sessions": 164769,
+          "availability": 1.0
+        },
+        "2": {
+          "n_sessions": 31545,
+          "availability": 0.9999341218893644
+        },
+        "3": {
+          "n_sessions": 16797,
+          "availability": 0.9997153509555278
+        },
+        "4": {
+          "n_sessions": 10419,
+          "availability": 0.9993041558690853
+        },
+        "5": {
+          "n_sessions": 6751,
+          "availability": 0.9989723744630425
+        },
+        "6": {
+          "n_sessions": 4788,
+          "availability": 0.9982410453216374
+        },
+        "7": {
+          "n_sessions": 3332,
+          "availability": 0.9983305822328932
+        },
+        "8": {
+          "n_sessions": 2404,
+          "availability": 0.9977186460066556
+        },
+        "9": {
+          "n_sessions": 1882,
+          "availability": 0.9964549017003188
+        },
+        "10": {
+          "n_sessions": 1578,
+          "availability": 0.9949401932826363
+        },
+        "11-20": {
+          "n_sessions": 5401,
+          "availability": 0.9906151638585448
+        },
+        "21+": {
+          "n_sessions": 1731,
+          "availability": 0.9731639948006933
+        }
+      },
+      "single_turn": {
+        "n_sessions": 164769,
+        "availability": 1.0
+      },
+      "multi_turn": {
+        "n_sessions": 86628,
+        "availability": 0.9982417636330055
+      }
+    },
+    "fixed_6": {
+      "k": 6,
+      "placement_seed": 42,
+      "mc_schedules": 64,
+      "mc_seed": 913000,
+      "by_length": {
+        "1": {
+          "n_sessions": 164769,
+          "availability": 1.0
+        },
+        "2": {
+          "n_sessions": 31545,
+          "availability": 0.9999613647170709
+        },
+        "3": {
+          "n_sessions": 16797,
+          "availability": 0.9997990712627255
+        },
+        "4": {
+          "n_sessions": 10419,
+          "availability": 0.9994496232843842
+        },
+        "5": {
+          "n_sessions": 6751,
+          "availability": 0.9992639979262331
+        },
+        "6": {
+          "n_sessions": 4788,
+          "availability": 0.9987566572681704
+        },
+        "7": {
+          "n_sessions": 3332,
+          "availability": 0.9987104216686674
+        },
+        "8": {
+          "n_sessions": 2404,
+          "availability": 0.9981671173044925
+        },
+        "9": {
+          "n_sessions": 1882,
+          "availability": 0.9974760892667375
+        },
+        "10": {
+          "n_sessions": 1578,
+          "availability": 0.9960491920152091
+        },
+        "11-20": {
+          "n_sessions": 5401,
+          "availability": 0.9928572255137937
+        },
+        "21+": {
+          "n_sessions": 1731,
+          "availability": 0.979518703061814
+        }
+      },
+      "single_turn": {
+        "n_sessions": 164769,
+        "availability": 1.0
+      },
+      "multi_turn": {
+        "n_sessions": 86628,
+        "availability": 0.998672845384864
+      }
+    },
+    "fixed_7": {
+      "k": 7,
+      "placement_seed": 42,
+      "mc_schedules": 64,
+      "mc_seed": 913000,
+      "by_length": {
+        "1": {
+          "n_sessions": 164769,
+          "availability": 1.0
+        },
+        "2": {
+          "n_sessions": 31545,
+          "availability": 0.9999697852274528
+        },
+        "3": {
+          "n_sessions": 16797,
+          "availability": 0.9998465127701375
+        },
+        "4": {
+          "n_sessions": 10419,
+          "availability": 0.9995171081677704
+        },
+        "5": {
+          "n_sessions": 6751,
+          "availability": 0.9994074951858983
+        },
+        "6": {
+          "n_sessions": 4788,
+          "availability": 0.9990275167084378
+        },
+        "7": {
+          "n_sessions": 3332,
+          "availability": 0.999141844237695
+        },
+        "8": {
+          "n_sessions": 2404,
+          "availability": 0.9985635919301165
+        },
+        "9": {
+          "n_sessions": 1882,
+          "availability": 0.9980157412327312
+        },
+        "10": {
+          "n_sessions": 1578,
+          "availability": 0.9967621197718631
+        },
+        "11-20": {
+          "n_sessions": 5401,
+          "availability": 0.9942371783003148
+        },
+        "21+": {
+          "n_sessions": 1731,
+          "availability": 0.9832557047949162
+        }
+      },
+      "single_turn": {
+        "n_sessions": 164769,
+        "availability": 1.0
+      },
+      "multi_turn": {
+        "n_sessions": 86628,
+        "availability": 0.9989323962806483
+      }
+    },
+    "fixed_8": {
+      "k": 8,
+      "placement_seed": 42,
+      "mc_schedules": 64,
+      "mc_seed": 913000,
+      "by_length": {
+        "1": {
+          "n_sessions": 164769,
+          "availability": 1.0
+        },
+        "2": {
+          "n_sessions": 31545,
+          "availability": 0.9999767197654145
+        },
+        "3": {
+          "n_sessions": 16797,
+          "availability": 0.9998697684110258
+        },
+        "4": {
+          "n_sessions": 10419,
+          "availability": 0.9995770947307803
+        },
+        "5": {
+          "n_sessions": 6751,
+          "availability": 0.9995116464227521
+        },
+        "6": {
+          "n_sessions": 4788,
+          "availability": 0.9991743682121972
+        },
+        "7": {
+          "n_sessions": 3332,
+          "availability": 0.9993012830132053
+        },
+        "8": {
+          "n_sessions": 2404,
+          "availability": 0.9988625727953411
+        },
+        "9": {
+          "n_sessions": 1882,
+          "availability": 0.9985221838469713
+        },
+        "10": {
+          "n_sessions": 1578,
+          "availability": 0.9971284854245881
+        },
+        "11-20": {
+          "n_sessions": 5401,
+          "availability": 0.9953943714127014
+        },
+        "21+": {
+          "n_sessions": 1731,
+          "availability": 0.9859817302137492
+        }
+      },
+      "single_turn": {
+        "n_sessions": 164769,
+        "availability": 1.0
+      },
+      "multi_turn": {
+        "n_sessions": 86628,
+        "availability": 0.9991216032922381
+      }
+    },
+    "fixed_9": {
+      "k": 9,
+      "placement_seed": 42,
+      "mc_schedules": 64,
+      "mc_seed": 913000,
+      "by_length": {
+        "1": {
+          "n_sessions": 164769,
+          "availability": 1.0
+        },
+        "2": {
+          "n_sessions": 31545,
+          "availability": 0.9999856355999366
+        },
+        "3": {
+          "n_sessions": 16797,
+          "availability": 0.9998920938262785
+        },
+        "4": {
+          "n_sessions": 10419,
+          "availability": 0.9996070880122853
+        },
+        "5": {
+          "n_sessions": 6751,
+          "availability": 0.9995857095245149
+        },
+        "6": {
+          "n_sessions": 4788,
+          "availability": 0.9993244830827067
+        },
+        "7": {
+          "n_sessions": 3332,
+          "availability": 0.9994654111644657
+        },
+        "8": {
+          "n_sessions": 2404,
+          "availability": 0.99901856281198
+        },
+        "9": {
+          "n_sessions": 1882,
+          "availability": 0.9986882306057385
+        },
+        "10": {
+          "n_sessions": 1578,
+          "availability": 0.9976235741444867
+        },
+        "11-20": {
+          "n_sessions": 5401,
+          "availability": 0.9960134697278282
+        },
+        "21+": {
+          "n_sessions": 1731,
+          "availability": 0.9880307625649913
+        }
+      },
+      "single_turn": {
+        "n_sessions": 164769,
+        "availability": 1.0
+      },
+      "multi_turn": {
+        "n_sessions": 86628,
+        "availability": 0.9992496652352588
+      }
+    },
+    "fixed_10": {
+      "k": 10,
+      "placement_seed": 42,
+      "mc_schedules": 64,
+      "mc_seed": 913000,
+      "by_length": {
+        "1": {
+          "n_sessions": 164769,
+          "availability": 1.0
+        },
+        "2": {
+          "n_sessions": 31545,
+          "availability": 0.9999871215723569
+        },
+        "3": {
+          "n_sessions": 16797,
+          "availability": 0.9999051169851759
+        },
+        "4": {
+          "n_sessions": 10419,
+          "availability": 0.9996310826374892
+        },
+        "5": {
+          "n_sessions": 6751,
+          "availability": 0.9996366279069767
+        },
+        "6": {
+          "n_sessions": 4788,
+          "availability": 0.9994289108187134
+        },
+        "7": {
+          "n_sessions": 3332,
+          "availability": 0.999624849939976
+        },
+        "8": {
+          "n_sessions": 2404,
+          "availability": 0.9991680532445923
+        },
+        "9": {
+          "n_sessions": 1882,
+          "availability": 0.9989539054197663
+        },
+        "10": {
+          "n_sessions": 1578,
+          "availability": 0.9978414131812421
+        },
+        "11-20": {
+          "n_sessions": 5401,
+          "availability": 0.9964937048694686
+        },
+        "21+": {
+          "n_sessions": 1731,
+          "availability": 0.9894479347198152
+        }
+      },
+      "single_turn": {
+        "n_sessions": 164769,
+        "availability": 1.0
+      },
+      "multi_turn": {
+        "n_sessions": 86628,
+        "availability": 0.9993436374497853
+      }
+    }
+  },
+  "elapsed_seconds": 431.11484265327454
+}

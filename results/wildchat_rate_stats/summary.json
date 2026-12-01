@@ -1,0 +1,98 @@
+{
+  "source": "/home/admin/cxl/ARRP-1/trace/WildChat-1M/wildchat_request_events.jsonl",
+  "note": "req/s 为请求完成速率；in-flight 并发数需额外时延数据",
+  "first_request_utc": "2023-04-09T00:01:45+00:00",
+  "last_request_utc": "2024-04-29T23:59:51+00:00",
+  "span_seconds": 33436687,
+  "requests_total": 1960074,
+  "mean_req_per_s_overall": 0.05862,
+  "mean_req_per_s_active_seconds": 1.029464,
+  "active_seconds": 1903976,
+  "active_seconds_pct": 5.694,
+  "zero_seconds_pct": 94.306,
+  "per_second_max": 7,
+  "per_second_distribution": {
+    "0": 31532711,
+    "1": 1849606,
+    "2": 52717,
+    "3": 1592,
+    "4": 51,
+    "5": 7,
+    "6": 2,
+    "7": 1
+  },
+  "minute": {
+    "bins": 557277,
+    "mean_requests": 3.52,
+    "mean_req_per_s": 0.05862,
+    "p50_requests": 3.0,
+    "p95_requests": 9.0,
+    "p99_requests": 13.0,
+    "max_requests": 50,
+    "max_req_per_s": 0.8333
+  },
+  "hour": {
+    "bins": 9287,
+    "mean_requests": 211.04,
+    "mean_req_per_s": 0.058622,
+    "p50_requests": 184.0,
+    "p95_requests": 454.0,
+    "p99_requests": 582.0,
+    "max_requests": 1670,
+    "max_req_per_s": 0.4639,
+    "cv": 0.5801
+  },
+  "day": {
+    "days": 387,
+    "mean_req_per_s": 0.05862,
+    "p50_req_per_s": 0.051076,
+    "p95_req_per_s": 0.11401,
+    "p99_req_per_s": 0.128963,
+    "max_req_per_s": 0.13897,
+    "cv": 0.4794
+  },
+  "peak_windows": [
+    {
+      "window_seconds": 1,
+      "window": "1s",
+      "peak_requests_in_window": 7,
+      "peak_req_per_s": 7.0,
+      "start_utc": "2024-03-29T06:27:44+00:00"
+    },
+    {
+      "window_seconds": 10,
+      "window": "10s",
+      "peak_requests_in_window": 24,
+      "peak_req_per_s": 2.4,
+      "start_utc": "2024-02-22T09:10:47+00:00"
+    },
+    {
+      "window_seconds": 60,
+      "window": "1min",
+      "peak_requests_in_window": 74,
+      "peak_req_per_s": 1.2333,
+      "start_utc": "2024-02-22T09:10:35+00:00"
+    },
+    {
+      "window_seconds": 300,
+      "window": "5min",
+      "peak_requests_in_window": 195,
+      "peak_req_per_s": 0.65,
+      "start_utc": "2023-10-29T12:15:10+00:00"
+    },
+    {
+      "window_seconds": 3600,
+      "window": "1h",
+      "peak_requests_in_window": 1832,
+      "peak_req_per_s": 0.5089,
+      "start_utc": "2023-10-29T11:37:30+00:00"
+    },
+    {
+      "window_seconds": 86400,
+      "window": "1d",
+      "peak_requests_in_window": 12436,
+      "peak_req_per_s": 0.1439,
+      "start_utc": "2023-06-12T13:46:58+00:00"
+    }
+  ]
+}

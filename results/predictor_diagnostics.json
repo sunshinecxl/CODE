@@ -1,0 +1,204 @@
+{
+  "test_records": 588503,
+  "label_positive_rate": 0.549181567468645,
+  "strategies": {
+    "lightgbm": {
+      "a": 0.14,
+      "b": 0.13,
+      "predictions_total": 588503,
+      "test_coverage": 1.0,
+      "missing_predictions": 0,
+      "replica_bands": {
+        "3": 542239,
+        "2": 1292,
+        "1": 44972
+      },
+      "expected_replica_writes": 4915794,
+      "metrics": {
+        "accuracy_at_0.5": 0.6017981216748258,
+        "auc": 0.6988973393983257,
+        "logloss": 0.6375743179131473,
+        "brier": 0.22650312427950509,
+        "positive_rate_label": 0.549181567468645,
+        "positive_rate_predicted": 0.39325542945405545,
+        "probability_mean": 0.4362842006822561
+      },
+      "top_probability_values": [
+        {
+          "value": 0.0285344424,
+          "count": 1862
+        },
+        {
+          "value": 0.040477549529,
+          "count": 1038
+        },
+        {
+          "value": 0.580172191038,
+          "count": 897
+        },
+        {
+          "value": 0.028463011626,
+          "count": 884
+        },
+        {
+          "value": 0.194608393881,
+          "count": 858
+        }
+      ],
+      "distinct_probability_values": 347780,
+      "simulated_replica_writes_mean": 4915794.0,
+      "replica_writes_match": true
+    },
+    "mlp": {
+      "a": 0.06,
+      "b": 0.05,
+      "predictions_total": 588503,
+      "test_coverage": 1.0,
+      "missing_predictions": 0,
+      "replica_bands": {
+        "3": 516879,
+        "2": 3612,
+        "1": 68012
+      },
+      "expected_replica_writes": 4266470,
+      "metrics": {
+        "accuracy_at_0.5": 0.6014531786583925,
+        "auc": 0.6554848571418747,
+        "logloss": 0.889510350516335,
+        "brier": 0.2550615683806316,
+        "positive_rate_label": 0.549181567468645,
+        "positive_rate_predicted": 0.42365289556722735,
+        "probability_mean": 0.41371203158120096
+      },
+      "top_probability_values": [
+        {
+          "value": 5.239792e-06,
+          "count": 6025
+        },
+        {
+          "value": 0.460685312748,
+          "count": 318
+        },
+        {
+          "value": 0.58690059185,
+          "count": 4
+        },
+        {
+          "value": 0.596033930779,
+          "count": 4
+        },
+        {
+          "value": 0.494341760874,
+          "count": 4
+        }
+      ],
+      "distinct_probability_values": 565202,
+      "simulated_replica_writes_mean": 4266470.0,
+      "replica_writes_match": true
+    },
+    "lpc": {
+      "a": 0.14,
+      "b": 0.13,
+      "predictions_total": 588503,
+      "test_coverage": 1.0,
+      "missing_predictions": 0,
+      "replica_bands": {
+        "3": 532330,
+        "2": 536,
+        "1": 55637
+      },
+      "expected_replica_writes": 4906405,
+      "metrics": {
+        "accuracy_at_0.5": 0.6545387194287879,
+        "auc": 0.702892855605988,
+        "logloss": 0.6013379820925405,
+        "brier": 0.2125165303401041,
+        "positive_rate_label": 0.549181567468645,
+        "positive_rate_predicted": 0.5945424237429546,
+        "probability_mean": 0.4739570919970142
+      },
+      "top_probability_values": [
+        {
+          "value": 0.488904625177,
+          "count": 1992
+        },
+        {
+          "value": 0.552187740803,
+          "count": 1664
+        },
+        {
+          "value": 0.546129703522,
+          "count": 905
+        },
+        {
+          "value": 0.538545668125,
+          "count": 636
+        },
+        {
+          "value": 0.529360234737,
+          "count": 570
+        }
+      ],
+      "distinct_probability_values": 498202,
+      "simulated_replica_writes_mean": 4906405.0,
+      "replica_writes_match": true
+    },
+    "wa": {
+      "a": 0.42,
+      "b": 0.41,
+      "predictions_total": 588503,
+      "test_coverage": 1.0,
+      "missing_predictions": 0,
+      "replica_bands": {
+        "3": 588503,
+        "2": 0,
+        "1": 0
+      },
+      "expected_replica_writes": 5381763,
+      "metrics": {
+        "accuracy_at_0.5": 0.6925232326768088,
+        "auc": 0.7179223603949775,
+        "logloss": 0.6174742370909946,
+        "brier": 0.21353348178755235,
+        "positive_rate_label": 0.549181567468645,
+        "positive_rate_predicted": 0.5728195098410713,
+        "probability_mean": 0.5690779500405823
+      },
+      "top_probability_values": [
+        {
+          "value": 0.424758584715,
+          "count": 251397
+        },
+        {
+          "value": 0.603240955772,
+          "count": 86628
+        },
+        {
+          "value": 0.746221852803,
+          "count": 68210
+        },
+        {
+          "value": 0.651339920483,
+          "count": 55083
+        },
+        {
+          "value": 0.679055484964,
+          "count": 38286
+        }
+      ],
+      "distinct_probability_values": 10,
+      "simulated_replica_writes_mean": 5381763.0,
+      "replica_writes_match": true
+    },
+    "fixed_2": {
+      "expected_replica_writes": 3587842,
+      "simulated_replica_writes_mean": 3587842.0,
+      "replica_writes_match": true
+    },
+    "fixed_3": {
+      "expected_replica_writes": 5381763,
+      "simulated_replica_writes_mean": 5381763.0,
+      "replica_writes_match": true
+    }
+  }
+}

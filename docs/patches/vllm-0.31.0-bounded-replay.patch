@@ -1,0 +1,11 @@
+--- /tmp/kv_cache_utils.py.orig	2026-11-20 10:12:43.367778419 +0800
++++ /home/admin/.conda/envs/infer/lib/python3.12/site-packages/vllm/v1/core/kv_cache_utils.py	2026-11-20 10:12:43.387778504 +0800
+@@ -1889,7 +1889,7 @@
+                 target_cls,
+                 # Promoted specs allocate blocks for all tokens and never free
+                 # below the window, so the trailing-edge extension is moot.
+-                drop=("extra_retained_tokens",),
++                drop=("extra_retained_tokens", "bounded_replay"),
+                 block_size=block_size,
+                 page_size_padded=promoted_page_size_padded(spec, block_size),
+             )

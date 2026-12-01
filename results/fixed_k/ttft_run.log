@@ -1,0 +1,14 @@
+加载 test split 元数据...
+共 588,503 条请求
+[TTFT] k=1..10 × 10 种子逐请求采样
+  fixed_1: mean=97.9ms P50=74.5ms P90=142.6ms P99=457.3ms (n=5,885,020) 耗时 111.6s
+  fixed_2: mean=96.4ms P50=74.5ms P90=140.8ms P99=429.7ms (n=5,885,020) 耗时 135.8s
+  fixed_3: mean=96.2ms P50=74.5ms P90=140.6ms P99=426.9ms (n=5,885,020) 耗时 163.9s
+  fixed_4: mean=96.1ms P50=74.5ms P90=140.5ms P99=425.4ms (n=5,885,020) 耗时 194.2s
+  fixed_5: mean=96.1ms P50=74.5ms P90=140.5ms P99=424.8ms (n=5,885,020) 耗时 224.5s
+  fixed_6: mean=96.1ms P50=74.5ms P90=140.5ms P99=424.6ms (n=5,885,020) 耗时 258.1s
+  fixed_7: mean=96.1ms P50=74.5ms P90=140.4ms P99=424.3ms (n=5,885,020) 耗时 285.6s
+  fixed_8: mean=96.1ms P50=74.5ms P90=140.4ms P99=424.2ms (n=5,885,020) 耗时 313.6s
+  fixed_9: mean=96.0ms P50=74.5ms P90=140.4ms P99=423.9ms (n=5,885,020) 耗时 346.4s
+  fixed_10: mean=96.0ms P50=74.5ms P90=140.4ms P99=423.7ms (n=5,885,020) 耗时 376.0s
+已写入 /home/admin/cxl/CODE/results/fixed_k/ttft.json
